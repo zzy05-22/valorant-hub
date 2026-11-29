@@ -1,20 +1,20 @@
 {
-  "syncedAt": "2026-11-28T10:57:21.899Z",
+  "syncedAt": "2026-11-29T11:05:15.437Z",
   "source": "vlr.gg",
   "players": [
     {
       "name": "Hals",
       "team": "FL",
-      "maps": 6,
-      "rounds": 107,
-      "rating": 1.82,
-      "acs": 331,
-      "kd": 2.46,
-      "kast": "81%",
-      "adr": 210.5,
-      "kills": 128,
-      "deaths": 52,
-      "assists": 45
+      "maps": 8,
+      "rounds": 140,
+      "rating": 1.72,
+      "acs": 308,
+      "kd": 2.28,
+      "kast": "83%",
+      "adr": 198.5,
+      "kills": 155,
+      "deaths": 68,
+      "assists": 67
     },
     {
       "name": "ensag",
@@ -29,20 +29,6 @@
       "kills": 229,
       "deaths": 111,
       "assists": 28
-    },
-    {
-      "name": "HYUN",
-      "team": "IGZA",
-      "maps": 8,
-      "rounds": 143,
-      "rating": 1.58,
-      "acs": 335,
-      "kd": 1.84,
-      "kast": "80%",
-      "adr": 205,
-      "kills": 169,
-      "deaths": 92,
-      "assists": 54
     },
     {
       "name": "yukine",
@@ -71,20 +57,6 @@
       "kills": 106,
       "deaths": 64,
       "assists": 39
-    },
-    {
-      "name": "Luca",
-      "team": "INS",
-      "maps": 6,
-      "rounds": 108,
-      "rating": 1.52,
-      "acs": 249,
-      "kd": 2,
-      "kast": "88%",
-      "adr": 158.7,
-      "kills": 96,
-      "deaths": 48,
-      "assists": 67
     },
     {
       "name": "benjes",
@@ -143,6 +115,20 @@
       "assists": 29
     },
     {
+      "name": "Dep",
+      "team": "RC",
+      "maps": 8,
+      "rounds": 133,
+      "rating": 1.48,
+      "acs": 234,
+      "kd": 2.11,
+      "kast": "80%",
+      "adr": 144.4,
+      "kills": 116,
+      "deaths": 55,
+      "assists": 37
+    },
+    {
       "name": "MonOkson",
       "team": "BXE",
       "maps": 10,
@@ -199,20 +185,6 @@
       "assists": 57
     },
     {
-      "name": "Dep",
-      "team": "RC",
-      "maps": 6,
-      "rounds": 103,
-      "rating": 1.46,
-      "acs": 230,
-      "kd": 1.96,
-      "kast": "78%",
-      "adr": 145.4,
-      "kills": 88,
-      "deaths": 45,
-      "assists": 35
-    },
-    {
       "name": "keznit",
       "team": "EL L",
       "maps": 15,
@@ -239,20 +211,6 @@
       "kills": 107,
       "deaths": 68,
       "assists": 41
-    },
-    {
-      "name": "Karaage",
-      "team": "INS",
-      "maps": 6,
-      "rounds": 108,
-      "rating": 1.45,
-      "acs": 269,
-      "kd": 2.04,
-      "kast": "85%",
-      "adr": 180.5,
-      "kills": 106,
-      "deaths": 52,
-      "assists": 23
     },
     {
       "name": "kyoka",
@@ -283,20 +241,6 @@
       "assists": 36
     },
     {
-      "name": "siraphop",
-      "team": "Sala",
-      "maps": 8,
-      "rounds": 161,
-      "rating": 1.44,
-      "acs": 276,
-      "kd": 1.67,
-      "kast": "83%",
-      "adr": 173.6,
-      "kills": 157,
-      "deaths": 94,
-      "assists": 63
-    },
-    {
       "name": "q1ng",
       "team": "",
       "maps": 6,
@@ -325,18 +269,18 @@
       "assists": 65
     },
     {
-      "name": "FIGHT",
-      "team": "Four",
-      "maps": 5,
-      "rounds": 104,
+      "name": "deviceHP",
+      "team": "FCY",
+      "maps": 7,
+      "rounds": 114,
       "rating": 1.44,
-      "acs": 318,
-      "kd": 1.59,
-      "kast": "79%",
-      "adr": 205.4,
-      "kills": 116,
-      "deaths": 73,
-      "assists": 31
+      "acs": 242,
+      "kd": 1.69,
+      "kast": "86%",
+      "adr": 156.3,
+      "kills": 98,
+      "deaths": 58,
+      "assists": 58
     },
     {
       "name": "Vidal",
@@ -351,6 +295,20 @@
       "kills": 132,
       "deaths": 84,
       "assists": 61
+    },
+    {
+      "name": "Kassielsy",
+      "team": "Fran",
+      "maps": 9,
+      "rounds": 185,
+      "rating": 1.43,
+      "acs": 271,
+      "kd": 1.59,
+      "kast": "79%",
+      "adr": 167.6,
+      "kills": 188,
+      "deaths": 118,
+      "assists": 38
     },
     {
       "name": "p0uco",
@@ -393,20 +351,6 @@
       "kills": 160,
       "deaths": 98,
       "assists": 48
-    },
-    {
-      "name": "ERIMINOS",
-      "team": "YG",
-      "maps": 8,
-      "rounds": 169,
-      "rating": 1.42,
-      "acs": 260,
-      "kd": 1.61,
-      "kast": "80%",
-      "adr": 170.8,
-      "kills": 163,
-      "deaths": 101,
-      "assists": 65
     },
     {
       "name": "Jiha",
@@ -465,18 +409,18 @@
       "assists": 38
     },
     {
-      "name": "Yoshiii",
-      "team": "RC",
-      "maps": 6,
-      "rounds": 103,
-      "rating": 1.41,
-      "acs": 214,
-      "kd": 1.71,
-      "kast": "86%",
-      "adr": 136.7,
-      "kills": 82,
-      "deaths": 48,
-      "assists": 54
+      "name": "heavenly",
+      "team": "",
+      "maps": 7,
+      "rounds": 138,
+      "rating": 1.42,
+      "acs": 276,
+      "kd": 1.58,
+      "kast": "78%",
+      "adr": 177.5,
+      "kills": 139,
+      "deaths": 88,
+      "assists": 37
     },
     {
       "name": "tr1ck",
@@ -505,20 +449,6 @@
       "kills": 138,
       "deaths": 91,
       "assists": 77
-    },
-    {
-      "name": "ki1wsy",
-      "team": "MTV",
-      "maps": 8,
-      "rounds": 149,
-      "rating": 1.41,
-      "acs": 253,
-      "kd": 1.68,
-      "kast": "84%",
-      "adr": 163.8,
-      "kills": 141,
-      "deaths": 84,
-      "assists": 53
     },
     {
       "name": "Joak",
@@ -619,18 +549,32 @@
       "assists": 102
     },
     {
+      "name": "Magnyi",
+      "team": "FL",
+      "maps": 8,
+      "rounds": 140,
+      "rating": 1.41,
+      "acs": 307,
+      "kd": 1.62,
+      "kast": "85%",
+      "adr": 196.2,
+      "kills": 156,
+      "deaths": 96,
+      "assists": 43
+    },
+    {
       "name": "koalanoob",
       "team": "AQ",
-      "maps": 31,
-      "rounds": 578,
+      "maps": 36,
+      "rounds": 691,
       "rating": 1.4,
       "acs": 280,
-      "kd": 1.42,
+      "kd": 1.38,
       "kast": "79%",
       "adr": 183.7,
-      "kills": 524,
-      "deaths": 370,
-      "assists": 179
+      "kills": 619,
+      "deaths": 449,
+      "assists": 205
     },
     {
       "name": "Shyy",
@@ -661,18 +605,18 @@
       "assists": 42
     },
     {
-      "name": "Kassielsy",
-      "team": "Fran",
-      "maps": 5,
-      "rounds": 102,
+      "name": "Karaage",
+      "team": "INS",
+      "maps": 8,
+      "rounds": 155,
       "rating": 1.4,
-      "acs": 261,
-      "kd": 1.6,
-      "kast": "77%",
-      "adr": 160.2,
-      "kills": 101,
-      "deaths": 63,
-      "assists": 22
+      "acs": 273,
+      "kd": 1.75,
+      "kast": "81%",
+      "adr": 184.9,
+      "kills": 152,
+      "deaths": 87,
+      "assists": 37
     },
     {
       "name": "bandz",
@@ -703,18 +647,32 @@
       "assists": 75
     },
     {
-      "name": "SacrificE",
-      "team": "SZ",
+      "name": "Yoshiii",
+      "team": "RC",
       "maps": 8,
-      "rounds": 147,
+      "rounds": 133,
       "rating": 1.39,
-      "acs": 293,
-      "kd": 1.55,
-      "kast": "83%",
-      "adr": 186.1,
-      "kills": 150,
-      "deaths": 97,
-      "assists": 45
+      "acs": 213,
+      "kd": 1.68,
+      "kast": "88%",
+      "adr": 133.5,
+      "kills": 104,
+      "deaths": 62,
+      "assists": 73
+    },
+    {
+      "name": "siraphop",
+      "team": "Sala",
+      "maps": 10,
+      "rounds": 198,
+      "rating": 1.39,
+      "acs": 266,
+      "kd": 1.58,
+      "kast": "80%",
+      "adr": 169.1,
+      "kills": 186,
+      "deaths": 118,
+      "assists": 68
     },
     {
       "name": "oasis",
@@ -729,20 +687,6 @@
       "kills": 111,
       "deaths": 73,
       "assists": 22
-    },
-    {
-      "name": "YamadaTaroNO1",
-      "team": "SZ",
-      "maps": 8,
-      "rounds": 147,
-      "rating": 1.39,
-      "acs": 242,
-      "kd": 1.76,
-      "kast": "82%",
-      "adr": 167.9,
-      "kills": 130,
-      "deaths": 74,
-      "assists": 34
     },
     {
       "name": "Sayu",
@@ -785,6 +729,20 @@
       "kills": 203,
       "deaths": 124,
       "assists": 35
+    },
+    {
+      "name": "HYUN",
+      "team": "IGZA",
+      "maps": 12,
+      "rounds": 212,
+      "rating": 1.39,
+      "acs": 299,
+      "kd": 1.51,
+      "kast": "77%",
+      "adr": 189.2,
+      "kills": 220,
+      "deaths": 146,
+      "assists": 78
     },
     {
       "name": "SaKu",
@@ -885,20 +843,6 @@
       "assists": 59
     },
     {
-      "name": "SDY",
-      "team": "FP",
-      "maps": 9,
-      "rounds": 167,
-      "rating": 1.38,
-      "acs": 274,
-      "kd": 1.6,
-      "kast": "74%",
-      "adr": 168.5,
-      "kills": 171,
-      "deaths": 107,
-      "assists": 25
-    },
-    {
       "name": "Sulaiman",
       "team": "",
       "maps": 10,
@@ -925,20 +869,6 @@
       "kills": 195,
       "deaths": 124,
       "assists": 126
-    },
-    {
-      "name": "Nexi",
-      "team": "JADE",
-      "maps": 6,
-      "rounds": 121,
-      "rating": 1.37,
-      "acs": 250,
-      "kd": 1.58,
-      "kast": "83%",
-      "adr": 170.1,
-      "kills": 112,
-      "deaths": 71,
-      "assists": 36
     },
     {
       "name": "StarBound",
@@ -1011,20 +941,6 @@
       "assists": 57
     },
     {
-      "name": "HoneyBunny",
-      "team": "MRG",
-      "maps": 6,
-      "rounds": 112,
-      "rating": 1.37,
-      "acs": 241,
-      "kd": 1.86,
-      "kast": "79%",
-      "adr": 148.2,
-      "kills": 104,
-      "deaths": 56,
-      "assists": 16
-    },
-    {
       "name": "nurahh",
       "team": "ATNA",
       "maps": 7,
@@ -1079,20 +995,6 @@
       "kills": 109,
       "deaths": 71,
       "assists": 21
-    },
-    {
-      "name": "Xyn",
-      "team": "IGZA",
-      "maps": 8,
-      "rounds": 143,
-      "rating": 1.37,
-      "acs": 270,
-      "kd": 1.53,
-      "kast": "81%",
-      "adr": 179,
-      "kills": 138,
-      "deaths": 90,
-      "assists": 59
     },
     {
       "name": "skyppervz",
@@ -1277,6 +1179,20 @@
       "assists": 48
     },
     {
+      "name": "SacrificE",
+      "team": "SZ",
+      "maps": 11,
+      "rounds": 209,
+      "rating": 1.35,
+      "acs": 285,
+      "kd": 1.47,
+      "kast": "81%",
+      "adr": 180.1,
+      "kills": 209,
+      "deaths": 142,
+      "assists": 63
+    },
+    {
       "name": "Baransel",
       "team": "",
       "maps": 7,
@@ -1289,34 +1205,6 @@
       "kills": 162,
       "deaths": 112,
       "assists": 30
-    },
-    {
-      "name": "Sovano",
-      "team": "Vege",
-      "maps": 9,
-      "rounds": 179,
-      "rating": 1.35,
-      "acs": 293,
-      "kd": 1.48,
-      "kast": "78%",
-      "adr": 194.3,
-      "kills": 191,
-      "deaths": 129,
-      "assists": 53
-    },
-    {
-      "name": "Inf",
-      "team": "MTV",
-      "maps": 8,
-      "rounds": 149,
-      "rating": 1.35,
-      "acs": 276,
-      "kd": 1.62,
-      "kast": "81%",
-      "adr": 188,
-      "kills": 146,
-      "deaths": 90,
-      "assists": 29
     },
     {
       "name": "wezzy",
@@ -1373,6 +1261,118 @@
       "kills": 155,
       "deaths": 88,
       "assists": 59
+    },
+    {
+      "name": "Bungy",
+      "team": "UQF",
+      "maps": 6,
+      "rounds": 125,
+      "rating": 1.35,
+      "acs": 266,
+      "kd": 1.45,
+      "kast": "77%",
+      "adr": 179.8,
+      "kills": 116,
+      "deaths": 80,
+      "assists": 34
+    },
+    {
+      "name": "ASHEN1",
+      "team": "",
+      "maps": 10,
+      "rounds": 189,
+      "rating": 1.35,
+      "acs": 250,
+      "kd": 1.44,
+      "kast": "76%",
+      "adr": 162.6,
+      "kills": 174,
+      "deaths": 121,
+      "assists": 51
+    },
+    {
+      "name": "X4nty",
+      "team": "",
+      "maps": 6,
+      "rounds": 111,
+      "rating": 1.35,
+      "acs": 255,
+      "kd": 1.44,
+      "kast": "78%",
+      "adr": 171,
+      "kills": 101,
+      "deaths": 70,
+      "assists": 28
+    },
+    {
+      "name": "Ceaxer",
+      "team": "",
+      "maps": 5,
+      "rounds": 122,
+      "rating": 1.35,
+      "acs": 295,
+      "kd": 1.38,
+      "kast": "73%",
+      "adr": 188.5,
+      "kills": 123,
+      "deaths": 89,
+      "assists": 40
+    },
+    {
+      "name": "yokee",
+      "team": "playboy",
+      "maps": 6,
+      "rounds": 113,
+      "rating": 1.35,
+      "acs": 267,
+      "kd": 1.38,
+      "kast": "70%",
+      "adr": 169.2,
+      "kills": 105,
+      "deaths": 76,
+      "assists": 28
+    },
+    {
+      "name": "YESicaN",
+      "team": "FCY",
+      "maps": 7,
+      "rounds": 114,
+      "rating": 1.34,
+      "acs": 208,
+      "kd": 1.67,
+      "kast": "88%",
+      "adr": 136.1,
+      "kills": 87,
+      "deaths": 52,
+      "assists": 73
+    },
+    {
+      "name": "Inf",
+      "team": "MTV",
+      "maps": 12,
+      "rounds": 223,
+      "rating": 1.34,
+      "acs": 270,
+      "kd": 1.58,
+      "kast": "78%",
+      "adr": 182.8,
+      "kills": 213,
+      "deaths": 135,
+      "assists": 51
+    },
+    {
+      "name": "Bearrett",
+      "team": "SCC",
+      "maps": 19,
+      "rounds": 351,
+      "rating": 1.34,
+      "acs": 249,
+      "kd": 1.59,
+      "kast": "79%",
+      "adr": 165.1,
+      "kills": 311,
+      "deaths": 196,
+      "assists": 139
     }
   ],
   "teams": [
@@ -1388,13 +1388,13 @@
     },
     {
       "rank": 3,
-      "name": "Fire Flux Esports",
-      "region": "Türkiye"
+      "name": "CGN Esports",
+      "region": "Germany"
     },
     {
       "rank": 4,
-      "name": "CGN Esports",
-      "region": "Germany"
+      "name": "Fire Flux Esports",
+      "region": "Türkiye"
     },
     {
       "rank": 5,
@@ -1503,8 +1503,8 @@
     },
     {
       "rank": 6,
-      "name": "BRASIL2002",
-      "region": "International"
+      "name": "Fluxo W7M",
+      "region": "Brazil"
     },
     {
       "rank": 7,
@@ -1518,8 +1518,8 @@
     },
     {
       "rank": 9,
-      "name": "Fluxo W7M",
-      "region": "Brazil"
+      "name": "BRASIL2002",
+      "region": "International"
     },
     {
       "rank": 10,
