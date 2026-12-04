@@ -1,21 +1,7 @@
 {
-  "syncedAt": "2026-12-03T01:08:40.504Z",
+  "syncedAt": "2026-12-04T03:37:09.289Z",
   "source": "vlr.gg",
   "players": [
-    {
-      "name": "Hals",
-      "team": "FL",
-      "maps": 8,
-      "rounds": 140,
-      "rating": 1.72,
-      "acs": 308,
-      "kd": 2.28,
-      "kast": "83%",
-      "adr": 198.5,
-      "kills": 155,
-      "deaths": 68,
-      "assists": 67
-    },
     {
       "name": "ensag",
       "team": "BRE",
@@ -43,20 +29,6 @@
       "kills": 139,
       "deaths": 84,
       "assists": 47
-    },
-    {
-      "name": "Midro",
-      "team": "30AT",
-      "maps": 8,
-      "rounds": 173,
-      "rating": 1.54,
-      "acs": 270,
-      "kd": 1.49,
-      "kast": "84%",
-      "adr": 178.8,
-      "kills": 146,
-      "deaths": 98,
-      "assists": 71
     },
     {
       "name": "j1ngle",
@@ -129,6 +101,20 @@
       "assists": 29
     },
     {
+      "name": "Hals",
+      "team": "FL",
+      "maps": 11,
+      "rounds": 207,
+      "rating": 1.48,
+      "acs": 273,
+      "kd": 1.77,
+      "kast": "77%",
+      "adr": 177.1,
+      "kills": 204,
+      "deaths": 115,
+      "assists": 85
+    },
+    {
       "name": "MonOkson",
       "team": "BXE",
       "maps": 10,
@@ -169,6 +155,20 @@
       "kills": 136,
       "deaths": 70,
       "assists": 19
+    },
+    {
+      "name": "netlov",
+      "team": "SLG",
+      "maps": 6,
+      "rounds": 107,
+      "rating": 1.47,
+      "acs": 290,
+      "kd": 1.87,
+      "kast": "79%",
+      "adr": 177.2,
+      "kills": 118,
+      "deaths": 63,
+      "assists": 25
     },
     {
       "name": "Gxxsta",
@@ -381,6 +381,20 @@
       "assists": 95
     },
     {
+      "name": "Jefz",
+      "team": "SLG",
+      "maps": 6,
+      "rounds": 107,
+      "rating": 1.41,
+      "acs": 219,
+      "kd": 1.55,
+      "kast": "83%",
+      "adr": 145.1,
+      "kills": 79,
+      "deaths": 51,
+      "assists": 74
+    },
+    {
       "name": "jk30",
       "team": "TwoF",
       "maps": 7,
@@ -393,20 +407,6 @@
       "kills": 138,
       "deaths": 91,
       "assists": 77
-    },
-    {
-      "name": "nightz",
-      "team": "C9",
-      "maps": 6,
-      "rounds": 134,
-      "rating": 1.41,
-      "acs": 268,
-      "kd": 1.63,
-      "kast": "80%",
-      "adr": 179.6,
-      "kills": 127,
-      "deaths": 78,
-      "assists": 43
     },
     {
       "name": "Joak",
@@ -519,20 +519,6 @@
       "kills": 150,
       "deaths": 96,
       "assists": 102
-    },
-    {
-      "name": "Magnyi",
-      "team": "FL",
-      "maps": 8,
-      "rounds": 140,
-      "rating": 1.41,
-      "acs": 307,
-      "kd": 1.62,
-      "kast": "85%",
-      "adr": 196.2,
-      "kills": 156,
-      "deaths": 96,
-      "assists": 43
     },
     {
       "name": "koalanoob",
@@ -715,20 +701,6 @@
       "kills": 291,
       "deaths": 170,
       "assists": 48
-    },
-    {
-      "name": "siraphop",
-      "team": "Sala",
-      "maps": 14,
-      "rounds": 274,
-      "rating": 1.38,
-      "acs": 262,
-      "kd": 1.6,
-      "kast": "81%",
-      "adr": 167,
-      "kills": 253,
-      "deaths": 158,
-      "assists": 90
     },
     {
       "name": "troizyyy",
@@ -997,6 +969,20 @@
       "assists": 44
     },
     {
+      "name": "keznit",
+      "team": "EL L",
+      "maps": 19,
+      "rounds": 354,
+      "rating": 1.36,
+      "acs": 258,
+      "kd": 1.58,
+      "kast": "80%",
+      "adr": 168.1,
+      "kills": 329,
+      "deaths": 208,
+      "assists": 130
+    },
+    {
       "name": "skyppervz",
       "team": "9ZG",
       "maps": 10,
@@ -1179,34 +1165,6 @@
       "assists": 48
     },
     {
-      "name": "keznit",
-      "team": "EL L",
-      "maps": 17,
-      "rounds": 315,
-      "rating": 1.35,
-      "acs": 252,
-      "kd": 1.57,
-      "kast": "79%",
-      "adr": 164.9,
-      "kills": 288,
-      "deaths": 183,
-      "assists": 109
-    },
-    {
-      "name": "SacrificE",
-      "team": "SZ",
-      "maps": 11,
-      "rounds": 209,
-      "rating": 1.35,
-      "acs": 285,
-      "kd": 1.47,
-      "kast": "81%",
-      "adr": 180.1,
-      "kills": 209,
-      "deaths": 142,
-      "assists": 63
-    },
-    {
       "name": "Baransel",
       "team": "",
       "maps": 7,
@@ -1347,6 +1305,20 @@
       "assists": 43
     },
     {
+      "name": "Xeppaa",
+      "team": "ENVY",
+      "maps": 10,
+      "rounds": 211,
+      "rating": 1.34,
+      "acs": 243,
+      "kd": 1.4,
+      "kast": "81%",
+      "adr": 155.2,
+      "kills": 181,
+      "deaths": 129,
+      "assists": 91
+    },
+    {
       "name": "f1cio",
       "team": "FCY",
       "maps": 11,
@@ -1373,6 +1345,34 @@
       "kills": 311,
       "deaths": 196,
       "assists": 139
+    },
+    {
+      "name": "frisk",
+      "team": "",
+      "maps": 6,
+      "rounds": 113,
+      "rating": 1.34,
+      "acs": 251,
+      "kd": 1.28,
+      "kast": "78%",
+      "adr": 157.7,
+      "kills": 101,
+      "deaths": 79,
+      "assists": 55
+    },
+    {
+      "name": "endoist",
+      "team": "XIP",
+      "maps": 13,
+      "rounds": 288,
+      "rating": 1.34,
+      "acs": 288,
+      "kd": 1.34,
+      "kast": "77%",
+      "adr": 189.2,
+      "kills": 283,
+      "deaths": 211,
+      "assists": 90
     }
   ],
   "teams": [
@@ -1388,43 +1388,43 @@
     },
     {
       "rank": 3,
-      "name": "Fire Flux Esports",
-      "region": "Türkiye"
-    },
-    {
-      "rank": 4,
       "name": "Karmine Corp",
       "region": "Europe"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "BBL Esports",
       "region": "Türkiye"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Team Liquid",
       "region": "Europe"
     },
     {
-      "rank": 7,
-      "name": "Eintracht Frankfurt",
-      "region": "Germany"
-    },
-    {
-      "rank": 8,
+      "rank": 6,
       "name": "Team Heretics",
       "region": "Europe"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "FUT Esports",
       "region": "Türkiye"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "name": "Eintracht Frankfurt",
+      "region": "Germany"
+    },
+    {
+      "rank": 9,
       "name": "Eternal Fire",
       "region": "Türkiye"
+    },
+    {
+      "rank": 10,
+      "name": "Gentle Mates",
+      "region": "Europe"
     },
     {
       "rank": 1,
@@ -1448,32 +1448,32 @@
     },
     {
       "rank": 5,
-      "name": "Shopify Rebellion Black",
-      "region": "United States"
-    },
-    {
-      "rank": 6,
-      "name": "Maryville University",
-      "region": "United States"
-    },
-    {
-      "rank": 7,
       "name": "SaD Esports",
       "region": "United States"
     },
     {
-      "rank": 8,
-      "name": "Wildcard",
-      "region": "United States"
-    },
-    {
-      "rank": 9,
+      "rank": 6,
       "name": "ENVY",
       "region": "United States"
     },
     {
-      "rank": 10,
+      "rank": 7,
+      "name": "Oafs",
+      "region": "United States"
+    },
+    {
+      "rank": 8,
       "name": "Sentinels",
+      "region": "United States"
+    },
+    {
+      "rank": 9,
+      "name": "meowwwwwwwwwwwwwwww",
+      "region": "International"
+    },
+    {
+      "rank": 10,
+      "name": "Maryville University",
       "region": "United States"
     },
     {
@@ -1488,32 +1488,32 @@
     },
     {
       "rank": 3,
-      "name": "Team Solid",
-      "region": "Brazil"
-    },
-    {
-      "rank": 4,
       "name": "2Game Esports",
       "region": "Brazil"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "ELEVATE",
       "region": "Brazil"
     },
     {
-      "rank": 6,
-      "name": "Fluxo W7M",
-      "region": "Brazil"
-    },
-    {
-      "rank": 7,
+      "rank": 5,
       "name": "MIBR Academy",
       "region": "Brazil"
     },
     {
-      "rank": 8,
+      "rank": 6,
       "name": "SÓ TEM VELHO",
+      "region": "Brazil"
+    },
+    {
+      "rank": 7,
+      "name": "Fluxo W7M",
+      "region": "Brazil"
+    },
+    {
+      "rank": 8,
+      "name": "Team Solid",
       "region": "Brazil"
     },
     {
