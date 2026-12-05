@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-04T03:37:09.289Z",
-  "version": "13.10.00.5893614",
+  "syncedAt": "2026-12-05T11:15:03.181Z",
+  "version": "13.11.00.6022148",
   "agents": [
     {
       "id": "gekko",
@@ -415,7 +415,7 @@
           },
           "en": {
             "name": "Blast Pack",
-            "description": "INSTANTLY throw a destructible <whitebold>Blast Pack</> that sticks to surfaces that fully arms after a delay. REACTIVATE to detonate, <debuffred>knocking away</> anything hit.\r\n\r\nIf fully armed, <whitebold>Blast Pack</> will also deal <debuffred>damage</> to enemies."
+            "description": "INSTANTLY throw a destructible <whitebold>Blast Pack</> that sticks to surfaces and fully arms after a delay. REACTIVATE to detonate, <debuffred>knocking away</> anything hit.\r\n\r\nIf fully armed, <whitebold>Blast Pack</> will also deal <debuffred>damage</> to enemies."
           },
           "icon": "https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/abilities/ability1/displayicon.png"
         },

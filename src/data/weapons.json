@@ -1,6 +1,6 @@
 {
-  "syncedAt": "2026-12-04T03:37:09.289Z",
-  "version": "13.10.00.5893614",
+  "syncedAt": "2026-12-05T11:15:03.181Z",
+  "version": "13.11.00.6022148",
   "weapons": [
     {
       "id": "odin",
@@ -118,9 +118,9 @@
       "credits": 2900,
       "displayIcon": "https://media.valorant-api.com/weapons/8db0a1bf-4a50-832a-4566-faaaa6d250ca/displayicon.png",
       "stats": {
-        "fireRate": 6.5,
+        "fireRate": 7,
         "magazineSize": 18,
-        "wallPenetration": "EWallPenetrationDisplayType::Medium"
+        "wallPenetration": "EWallPenetrationDisplayType::High"
       },
       "damageRanges": [
         {
