@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-04T03:37:09.289Z",
+  "syncedAt": "2026-12-06T10:59:33.202Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -101,20 +101,6 @@
       "assists": 29
     },
     {
-      "name": "Hals",
-      "team": "FL",
-      "maps": 11,
-      "rounds": 207,
-      "rating": 1.48,
-      "acs": 273,
-      "kd": 1.77,
-      "kast": "77%",
-      "adr": 177.1,
-      "kills": 204,
-      "deaths": 115,
-      "assists": 85
-    },
-    {
       "name": "MonOkson",
       "team": "BXE",
       "maps": 10,
@@ -155,20 +141,6 @@
       "kills": 136,
       "deaths": 70,
       "assists": 19
-    },
-    {
-      "name": "netlov",
-      "team": "SLG",
-      "maps": 6,
-      "rounds": 107,
-      "rating": 1.47,
-      "acs": 290,
-      "kd": 1.87,
-      "kast": "79%",
-      "adr": 177.2,
-      "kills": 118,
-      "deaths": 63,
-      "assists": 25
     },
     {
       "name": "Gxxsta",
@@ -381,20 +353,6 @@
       "assists": 95
     },
     {
-      "name": "Jefz",
-      "team": "SLG",
-      "maps": 6,
-      "rounds": 107,
-      "rating": 1.41,
-      "acs": 219,
-      "kd": 1.55,
-      "kast": "83%",
-      "adr": 145.1,
-      "kills": 79,
-      "deaths": 51,
-      "assists": 74
-    },
-    {
       "name": "jk30",
       "team": "TwoF",
       "maps": 7,
@@ -523,16 +481,16 @@
     {
       "name": "koalanoob",
       "team": "AQ",
-      "maps": 39,
-      "rounds": 747,
+      "maps": 41,
+      "rounds": 791,
       "rating": 1.4,
       "acs": 280,
-      "kd": 1.39,
+      "kd": 1.41,
       "kast": "79%",
       "adr": 183.7,
-      "kills": 672,
-      "deaths": 482,
-      "assists": 216
+      "kills": 712,
+      "deaths": 505,
+      "assists": 226
     },
     {
       "name": "Shyy",
@@ -603,20 +561,6 @@
       "kills": 254,
       "deaths": 169,
       "assists": 75
-    },
-    {
-      "name": "Jremy",
-      "team": "RC",
-      "maps": 10,
-      "rounds": 177,
-      "rating": 1.39,
-      "acs": 266,
-      "kd": 1.65,
-      "kast": "84%",
-      "adr": 181.4,
-      "kills": 167,
-      "deaths": 101,
-      "assists": 79
     },
     {
       "name": "oasis",
@@ -701,6 +645,20 @@
       "kills": 291,
       "deaths": 170,
       "assists": 48
+    },
+    {
+      "name": "Jremy",
+      "team": "RC",
+      "maps": 14,
+      "rounds": 256,
+      "rating": 1.38,
+      "acs": 269,
+      "kd": 1.54,
+      "kast": "79%",
+      "adr": 179.9,
+      "kills": 242,
+      "deaths": 157,
+      "assists": 93
     },
     {
       "name": "troizyyy",
@@ -799,20 +757,6 @@
       "kills": 195,
       "deaths": 124,
       "assists": 126
-    },
-    {
-      "name": "Yoshiii",
-      "team": "RC",
-      "maps": 10,
-      "rounds": 177,
-      "rating": 1.37,
-      "acs": 213,
-      "kd": 1.6,
-      "kast": "87%",
-      "adr": 133,
-      "kills": 139,
-      "deaths": 87,
-      "assists": 96
     },
     {
       "name": "StarBound",
@@ -953,34 +897,6 @@
       "kills": 147,
       "deaths": 101,
       "assists": 45
-    },
-    {
-      "name": "Dep",
-      "team": "RC",
-      "maps": 10,
-      "rounds": 177,
-      "rating": 1.36,
-      "acs": 219,
-      "kd": 1.79,
-      "kast": "77%",
-      "adr": 134.8,
-      "kills": 143,
-      "deaths": 80,
-      "assists": 44
-    },
-    {
-      "name": "keznit",
-      "team": "EL L",
-      "maps": 19,
-      "rounds": 354,
-      "rating": 1.36,
-      "acs": 258,
-      "kd": 1.58,
-      "kast": "80%",
-      "adr": 168.1,
-      "kills": 329,
-      "deaths": 208,
-      "assists": 130
     },
     {
       "name": "skyppervz",
@@ -1179,6 +1095,20 @@
       "assists": 30
     },
     {
+      "name": "Hals",
+      "team": "FL",
+      "maps": 16,
+      "rounds": 309,
+      "rating": 1.35,
+      "acs": 254,
+      "kd": 1.51,
+      "kast": "77%",
+      "adr": 168.8,
+      "kills": 281,
+      "deaths": 186,
+      "assists": 129
+    },
+    {
       "name": "wezzy",
       "team": "",
       "maps": 7,
@@ -1193,8 +1123,22 @@
       "assists": 46
     },
     {
+      "name": "netlov",
+      "team": "SLG",
+      "maps": 16,
+      "rounds": 296,
+      "rating": 1.35,
+      "acs": 266,
+      "kd": 1.6,
+      "kast": "79%",
+      "adr": 171.5,
+      "kills": 292,
+      "deaths": 182,
+      "assists": 62
+    },
+    {
       "name": "krish",
-      "team": "",
+      "team": "ZYN",
       "maps": 11,
       "rounds": 198,
       "rating": 1.35,
@@ -1305,20 +1249,6 @@
       "assists": 43
     },
     {
-      "name": "Xeppaa",
-      "team": "ENVY",
-      "maps": 10,
-      "rounds": 211,
-      "rating": 1.34,
-      "acs": 243,
-      "kd": 1.4,
-      "kast": "81%",
-      "adr": 155.2,
-      "kills": 181,
-      "deaths": 129,
-      "assists": 91
-    },
-    {
       "name": "f1cio",
       "team": "FCY",
       "maps": 11,
@@ -1373,6 +1303,76 @@
       "kills": 283,
       "deaths": 211,
       "assists": 90
+    },
+    {
+      "name": "niko",
+      "team": "",
+      "maps": 7,
+      "rounds": 130,
+      "rating": 1.34,
+      "acs": 219,
+      "kd": 1.53,
+      "kast": "83%",
+      "adr": 150.4,
+      "kills": 101,
+      "deaths": 66,
+      "assists": 53
+    },
+    {
+      "name": "Sunzeraaaaaaaa",
+      "team": "Thai",
+      "maps": 6,
+      "rounds": 138,
+      "rating": 1.34,
+      "acs": 270,
+      "kd": 1.33,
+      "kast": "78%",
+      "adr": 174.8,
+      "kills": 132,
+      "deaths": 99,
+      "assists": 60
+    },
+    {
+      "name": "nayi",
+      "team": "",
+      "maps": 25,
+      "rounds": 466,
+      "rating": 1.34,
+      "acs": 245,
+      "kd": 1.54,
+      "kast": "81%",
+      "adr": 162.8,
+      "kills": 424,
+      "deaths": 275,
+      "assists": 153
+    },
+    {
+      "name": "Midro",
+      "team": "30AT",
+      "maps": 10,
+      "rounds": 215,
+      "rating": 1.34,
+      "acs": 243,
+      "kd": 1.34,
+      "kast": "77%",
+      "adr": 162.1,
+      "kills": 172,
+      "deaths": 128,
+      "assists": 80
+    },
+    {
+      "name": "GARDE",
+      "team": "Twig",
+      "maps": 8,
+      "rounds": 176,
+      "rating": 1.34,
+      "acs": 264,
+      "kd": 1.42,
+      "kast": "76%",
+      "adr": 177.6,
+      "kills": 160,
+      "deaths": 113,
+      "assists": 70
     }
   ],
   "teams": [
@@ -1383,18 +1383,18 @@
     },
     {
       "rank": 2,
-      "name": "CGN Esports",
-      "region": "Germany"
-    },
-    {
-      "rank": 3,
       "name": "Karmine Corp",
       "region": "Europe"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "BBL Esports",
       "region": "Türkiye"
+    },
+    {
+      "rank": 4,
+      "name": "CGN Esports",
+      "region": "Germany"
     },
     {
       "rank": 5,
@@ -1453,27 +1453,27 @@
     },
     {
       "rank": 6,
-      "name": "ENVY",
-      "region": "United States"
-    },
-    {
-      "rank": 7,
-      "name": "Oafs",
-      "region": "United States"
-    },
-    {
-      "rank": 8,
       "name": "Sentinels",
       "region": "United States"
     },
     {
-      "rank": 9,
+      "rank": 7,
       "name": "meowwwwwwwwwwwwwwww",
       "region": "International"
     },
     {
-      "rank": 10,
+      "rank": 8,
+      "name": "yoshi industries",
+      "region": "International"
+    },
+    {
+      "rank": 9,
       "name": "Maryville University",
+      "region": "United States"
+    },
+    {
+      "rank": 10,
+      "name": "Shopify Rebellion Black",
       "region": "United States"
     },
     {
@@ -1513,7 +1513,7 @@
     },
     {
       "rank": 8,
-      "name": "Team Solid",
+      "name": "Mafiosos",
       "region": "Brazil"
     },
     {
