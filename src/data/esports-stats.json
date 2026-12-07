@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T10:59:33.202Z",
+  "syncedAt": "2026-12-07T12:13:28.810Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -647,20 +647,6 @@
       "assists": 48
     },
     {
-      "name": "Jremy",
-      "team": "RC",
-      "maps": 14,
-      "rounds": 256,
-      "rating": 1.38,
-      "acs": 269,
-      "kd": 1.54,
-      "kast": "79%",
-      "adr": 179.9,
-      "kills": 242,
-      "deaths": 157,
-      "assists": 93
-    },
-    {
       "name": "troizyyy",
       "team": "",
       "maps": 26,
@@ -1012,7 +998,7 @@
     },
     {
       "name": "Imran",
-      "team": "",
+      "team": "FC C",
       "maps": 12,
       "rounds": 227,
       "rating": 1.36,
@@ -1291,20 +1277,6 @@
       "assists": 55
     },
     {
-      "name": "endoist",
-      "team": "XIP",
-      "maps": 13,
-      "rounds": 288,
-      "rating": 1.34,
-      "acs": 288,
-      "kd": 1.34,
-      "kast": "77%",
-      "adr": 189.2,
-      "kills": 283,
-      "deaths": 211,
-      "assists": 90
-    },
-    {
       "name": "niko",
       "team": "",
       "maps": 7,
@@ -1373,6 +1345,34 @@
       "kills": 160,
       "deaths": 113,
       "assists": 70
+    },
+    {
+      "name": "bloom",
+      "team": "",
+      "maps": 12,
+      "rounds": 235,
+      "rating": 1.34,
+      "acs": 240,
+      "kd": 1.4,
+      "kast": "82%",
+      "adr": 158.4,
+      "kills": 200,
+      "deaths": 143,
+      "assists": 107
+    },
+    {
+      "name": "never",
+      "team": "die",
+      "maps": 10,
+      "rounds": 178,
+      "rating": 1.34,
+      "acs": 264,
+      "kd": 1.45,
+      "kast": "74%",
+      "adr": 172.5,
+      "kills": 172,
+      "deaths": 119,
+      "assists": 62
     }
   ],
   "teams": [
@@ -1418,7 +1418,7 @@
     },
     {
       "rank": 9,
-      "name": "Eternal Fire",
+      "name": "Galatasaray Esports",
       "region": "Türkiye"
     },
     {
@@ -1433,13 +1433,13 @@
     },
     {
       "rank": 2,
-      "name": "NRG",
-      "region": "United States"
+      "name": "LEVIATÁN",
+      "region": "Argentina"
     },
     {
       "rank": 3,
-      "name": "LEVIATÁN",
-      "region": "Argentina"
+      "name": "NRG",
+      "region": "United States"
     },
     {
       "rank": 4,
@@ -1453,17 +1453,17 @@
     },
     {
       "rank": 6,
-      "name": "Sentinels",
+      "name": "Shopify Rebellion Black",
       "region": "United States"
     },
     {
       "rank": 7,
-      "name": "meowwwwwwwwwwwwwwww",
-      "region": "International"
+      "name": "Sentinels",
+      "region": "United States"
     },
     {
       "rank": 8,
-      "name": "yoshi industries",
+      "name": "meowwwwwwwwwwwwwwww",
       "region": "International"
     },
     {
@@ -1473,8 +1473,8 @@
     },
     {
       "rank": 10,
-      "name": "Shopify Rebellion Black",
-      "region": "United States"
+      "name": "yoshi industries",
+      "region": "International"
     },
     {
       "rank": 1,
@@ -1483,12 +1483,12 @@
     },
     {
       "rank": 2,
-      "name": "MIBR",
+      "name": "2Game Esports",
       "region": "Brazil"
     },
     {
       "rank": 3,
-      "name": "2Game Esports",
+      "name": "MIBR",
       "region": "Brazil"
     },
     {
