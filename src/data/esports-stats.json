@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-07T12:13:28.810Z",
+  "syncedAt": "2026-12-08T13:43:23.066Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -421,20 +421,6 @@
       "kills": 112,
       "deaths": 74,
       "assists": 25
-    },
-    {
-      "name": "deviceHP",
-      "team": "FCY",
-      "maps": 11,
-      "rounds": 187,
-      "rating": 1.41,
-      "acs": 249,
-      "kd": 1.63,
-      "kast": "86%",
-      "adr": 163.6,
-      "kills": 161,
-      "deaths": 99,
-      "assists": 102
     },
     {
       "name": "Snop",
@@ -928,7 +914,7 @@
     },
     {
       "name": "Peppe",
-      "team": "VDX",
+      "team": "deen",
       "maps": 6,
       "rounds": 124,
       "rating": 1.36,
@@ -1166,7 +1152,7 @@
     },
     {
       "name": "ASHEN1",
-      "team": "",
+      "team": "ZURA",
       "maps": 10,
       "rounds": 189,
       "rating": 1.35,
@@ -1233,20 +1219,6 @@
       "kills": 145,
       "deaths": 103,
       "assists": 43
-    },
-    {
-      "name": "f1cio",
-      "team": "FCY",
-      "maps": 11,
-      "rounds": 187,
-      "rating": 1.34,
-      "acs": 230,
-      "kd": 1.65,
-      "kast": "82%",
-      "adr": 144.6,
-      "kills": 158,
-      "deaths": 96,
-      "assists": 86
     },
     {
       "name": "Bearrett",
@@ -1373,6 +1345,34 @@
       "kills": 172,
       "deaths": 119,
       "assists": 62
+    },
+    {
+      "name": "Efina",
+      "team": "",
+      "maps": 7,
+      "rounds": 142,
+      "rating": 1.33,
+      "acs": 221,
+      "kd": 1.68,
+      "kast": "85%",
+      "adr": 135.3,
+      "kills": 119,
+      "deaths": 71,
+      "assists": 66
+    },
+    {
+      "name": "mehzy",
+      "team": "",
+      "maps": 10,
+      "rounds": 183,
+      "rating": 1.33,
+      "acs": 273,
+      "kd": 1.51,
+      "kast": "75%",
+      "adr": 180.8,
+      "kills": 184,
+      "deaths": 122,
+      "assists": 51
     }
   ],
   "teams": [

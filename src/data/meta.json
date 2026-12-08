@@ -1,178 +1,62 @@
 {
   "event": {
-    "id": 3219,
-    "name": "China National Tournament Season 7 Finals"
+    "id": 3247,
+    "name": "Tesfed Turkish Cup 2026"
   },
   "maps": [
     {
-      "name": "Haven",
-      "matches": 11,
-      "atkWin": 46,
-      "defWin": 54,
+      "name": "Abyss",
+      "matches": 7,
+      "atkWin": 58,
+      "defWin": 42,
       "picks": [
         {
-          "agent": "Omen",
-          "pct": 91
-        },
-        {
           "agent": "Neon",
-          "pct": 100
+          "pct": 43
         },
         {
-          "agent": "Cypher",
-          "pct": 68
+          "agent": "Omen",
+          "pct": 21
         },
         {
           "agent": "Sova",
-          "pct": 100
+          "pct": 93
         },
         {
           "agent": "Fade",
-          "pct": 0
+          "pct": 7
         },
         {
           "agent": "Chamber",
-          "pct": 23
-        },
-        {
-          "agent": "Waylay",
-          "pct": 5
-        },
-        {
-          "agent": "Yoru",
-          "pct": 23
-        },
-        {
-          "agent": "Phoenix",
-          "pct": 41
-        },
-        {
-          "agent": "Viper",
-          "pct": 9
-        },
-        {
-          "agent": "Jett",
-          "pct": 18
-        },
-        {
-          "agent": "Raze",
-          "pct": 0
-        },
-        {
-          "agent": "Sage",
-          "pct": 5
-        },
-        {
-          "agent": "Brimstone",
-          "pct": 0
-        },
-        {
-          "agent": "Skye",
-          "pct": 0
-        },
-        {
-          "agent": "Vyse",
-          "pct": 0
-        },
-        {
-          "agent": "Killjoy",
-          "pct": 9
+          "pct": 29
         },
         {
           "agent": "Hush",
+          "pct": 29
+        },
+        {
+          "agent": "Waylay",
+          "pct": 57
+        },
+        {
+          "agent": "Cypher",
+          "pct": 21
+        },
+        {
+          "agent": "Harbor",
+          "pct": 64
+        },
+        {
+          "agent": "Astra",
+          "pct": 57
+        },
+        {
+          "agent": "Sage",
           "pct": 0
         },
         {
           "agent": "Clove",
-          "pct": 9
-        },
-        {
-          "agent": "Tejo",
-          "pct": 0
-        },
-        {
-          "agent": "Astra",
-          "pct": 0
-        },
-        {
-          "agent": "Reyna",
-          "pct": 0
-        },
-        {
-          "agent": "Harbor",
-          "pct": 0
-        },
-        {
-          "agent": "Breach",
-          "pct": 0
-        },
-        {
-          "agent": "Kayo",
-          "pct": 0
-        },
-        {
-          "agent": "Iso",
-          "pct": 0
-        },
-        {
-          "agent": "Veto",
-          "pct": 0
-        },
-        {
-          "agent": "Gekko",
-          "pct": 0
-        },
-        {
-          "agent": "Deadlock",
-          "pct": 0
-        },
-        {
-          "agent": "Miks",
-          "pct": 0
-        }
-      ]
-    },
-    {
-      "name": "Sunset",
-      "matches": 10,
-      "atkWin": 57,
-      "defWin": 43,
-      "picks": [
-        {
-          "agent": "Omen",
-          "pct": 100
-        },
-        {
-          "agent": "Neon",
-          "pct": 95
-        },
-        {
-          "agent": "Cypher",
-          "pct": 40
-        },
-        {
-          "agent": "Sova",
-          "pct": 55
-        },
-        {
-          "agent": "Fade",
-          "pct": 50
-        },
-        {
-          "agent": "Chamber",
-          "pct": 55
-        },
-        {
-          "agent": "Waylay",
-          "pct": 20
-        },
-        {
-          "agent": "Yoru",
-          "pct": 15
-        },
-        {
-          "agent": "Phoenix",
-          "pct": 20
+          "pct": 14
         },
         {
           "agent": "Viper",
@@ -180,58 +64,42 @@
         },
         {
           "agent": "Jett",
-          "pct": 10
+          "pct": 21
         },
         {
           "agent": "Raze",
-          "pct": 10
+          "pct": 0
         },
         {
-          "agent": "Sage",
-          "pct": 20
+          "agent": "Yoru",
+          "pct": 21
+        },
+        {
+          "agent": "Iso",
+          "pct": 14
         },
         {
           "agent": "Brimstone",
           "pct": 0
         },
         {
-          "agent": "Skye",
+          "agent": "Vyse",
           "pct": 0
         },
         {
-          "agent": "Vyse",
-          "pct": 5
+          "agent": "Reyna",
+          "pct": 7
+        },
+        {
+          "agent": "Breach",
+          "pct": 0
         },
         {
           "agent": "Killjoy",
           "pct": 0
         },
         {
-          "agent": "Hush",
-          "pct": 5
-        },
-        {
-          "agent": "Clove",
-          "pct": 0
-        },
-        {
-          "agent": "Tejo",
-          "pct": 0
-        },
-        {
-          "agent": "Astra",
-          "pct": 0
-        },
-        {
-          "agent": "Reyna",
-          "pct": 0
-        },
-        {
-          "agent": "Harbor",
-          "pct": 0
-        },
-        {
-          "agent": "Breach",
+          "agent": "Phoenix",
           "pct": 0
         },
         {
@@ -239,15 +107,19 @@
           "pct": 0
         },
         {
-          "agent": "Iso",
-          "pct": 0
-        },
-        {
-          "agent": "Veto",
+          "agent": "Skye",
           "pct": 0
         },
         {
           "agent": "Gekko",
+          "pct": 0
+        },
+        {
+          "agent": "Tejo",
+          "pct": 0
+        },
+        {
+          "agent": "Veto",
           "pct": 0
         },
         {
@@ -262,216 +134,44 @@
     },
     {
       "name": "Lotus",
-      "matches": 9,
-      "atkWin": 57,
-      "defWin": 43,
+      "matches": 5,
+      "atkWin": 52,
+      "defWin": 48,
       "picks": [
-        {
-          "agent": "Omen",
-          "pct": 100
-        },
         {
           "agent": "Neon",
-          "pct": 94
+          "pct": 90
         },
-        {
-          "agent": "Cypher",
-          "pct": 50
-        },
-        {
-          "agent": "Sova",
-          "pct": 0
-        },
-        {
-          "agent": "Fade",
-          "pct": 94
-        },
-        {
-          "agent": "Chamber",
-          "pct": 44
-        },
-        {
-          "agent": "Waylay",
-          "pct": 11
-        },
-        {
-          "agent": "Yoru",
-          "pct": 6
-        },
-        {
-          "agent": "Phoenix",
-          "pct": 0
-        },
-        {
-          "agent": "Viper",
-          "pct": 17
-        },
-        {
-          "agent": "Jett",
-          "pct": 11
-        },
-        {
-          "agent": "Raze",
-          "pct": 33
-        },
-        {
-          "agent": "Sage",
-          "pct": 6
-        },
-        {
-          "agent": "Brimstone",
-          "pct": 0
-        },
-        {
-          "agent": "Skye",
-          "pct": 6
-        },
-        {
-          "agent": "Vyse",
-          "pct": 22
-        },
-        {
-          "agent": "Killjoy",
-          "pct": 0
-        },
-        {
-          "agent": "Hush",
-          "pct": 6
-        },
-        {
-          "agent": "Clove",
-          "pct": 0
-        },
-        {
-          "agent": "Tejo",
-          "pct": 0
-        },
-        {
-          "agent": "Astra",
-          "pct": 0
-        },
-        {
-          "agent": "Reyna",
-          "pct": 0
-        },
-        {
-          "agent": "Harbor",
-          "pct": 0
-        },
-        {
-          "agent": "Breach",
-          "pct": 0
-        },
-        {
-          "agent": "Kayo",
-          "pct": 0
-        },
-        {
-          "agent": "Iso",
-          "pct": 0
-        },
-        {
-          "agent": "Veto",
-          "pct": 0
-        },
-        {
-          "agent": "Gekko",
-          "pct": 0
-        },
-        {
-          "agent": "Deadlock",
-          "pct": 0
-        },
-        {
-          "agent": "Miks",
-          "pct": 0
-        }
-      ]
-    },
-    {
-      "name": "Summit",
-      "matches": 5,
-      "atkWin": 39,
-      "defWin": 61,
-      "picks": [
         {
           "agent": "Omen",
           "pct": 80
         },
         {
-          "agent": "Neon",
+          "agent": "Sova",
+          "pct": 0
+        },
+        {
+          "agent": "Fade",
+          "pct": 100
+        },
+        {
+          "agent": "Chamber",
+          "pct": 20
+        },
+        {
+          "agent": "Hush",
           "pct": 50
+        },
+        {
+          "agent": "Waylay",
+          "pct": 20
         },
         {
           "agent": "Cypher",
           "pct": 50
         },
         {
-          "agent": "Sova",
-          "pct": 20
-        },
-        {
-          "agent": "Fade",
-          "pct": 60
-        },
-        {
-          "agent": "Chamber",
-          "pct": 40
-        },
-        {
-          "agent": "Waylay",
-          "pct": 30
-        },
-        {
-          "agent": "Yoru",
-          "pct": 40
-        },
-        {
-          "agent": "Phoenix",
-          "pct": 20
-        },
-        {
-          "agent": "Viper",
-          "pct": 0
-        },
-        {
-          "agent": "Jett",
-          "pct": 0
-        },
-        {
-          "agent": "Raze",
-          "pct": 0
-        },
-        {
-          "agent": "Sage",
-          "pct": 10
-        },
-        {
-          "agent": "Brimstone",
-          "pct": 0
-        },
-        {
-          "agent": "Skye",
-          "pct": 0
-        },
-        {
-          "agent": "Vyse",
-          "pct": 0
-        },
-        {
-          "agent": "Killjoy",
-          "pct": 0
-        },
-        {
-          "agent": "Hush",
-          "pct": 0
-        },
-        {
-          "agent": "Clove",
-          "pct": 0
-        },
-        {
-          "agent": "Tejo",
+          "agent": "Harbor",
           "pct": 0
         },
         {
@@ -479,19 +179,27 @@
           "pct": 0
         },
         {
-          "agent": "Reyna",
+          "agent": "Sage",
           "pct": 0
         },
         {
-          "agent": "Harbor",
-          "pct": 0
+          "agent": "Clove",
+          "pct": 20
         },
         {
-          "agent": "Breach",
-          "pct": 0
+          "agent": "Viper",
+          "pct": 20
         },
         {
-          "agent": "Kayo",
+          "agent": "Jett",
+          "pct": 10
+        },
+        {
+          "agent": "Raze",
+          "pct": 20
+        },
+        {
+          "agent": "Yoru",
           "pct": 0
         },
         {
@@ -499,11 +207,47 @@
           "pct": 0
         },
         {
-          "agent": "Veto",
+          "agent": "Brimstone",
+          "pct": 0
+        },
+        {
+          "agent": "Vyse",
+          "pct": 20
+        },
+        {
+          "agent": "Reyna",
+          "pct": 0
+        },
+        {
+          "agent": "Breach",
+          "pct": 0
+        },
+        {
+          "agent": "Killjoy",
+          "pct": 0
+        },
+        {
+          "agent": "Phoenix",
+          "pct": 0
+        },
+        {
+          "agent": "Kayo",
+          "pct": 0
+        },
+        {
+          "agent": "Skye",
           "pct": 0
         },
         {
           "agent": "Gekko",
+          "pct": 0
+        },
+        {
+          "agent": "Tejo",
+          "pct": 0
+        },
+        {
+          "agent": "Veto",
           "pct": 0
         },
         {
@@ -517,46 +261,58 @@
       ]
     },
     {
-      "name": "Abyss",
-      "matches": 3,
-      "atkWin": 57,
-      "defWin": 43,
+      "name": "Sunset",
+      "matches": 4,
+      "atkWin": 37,
+      "defWin": 63,
       "picks": [
         {
-          "agent": "Omen",
-          "pct": 67
+          "agent": "Neon",
+          "pct": 100
         },
         {
-          "agent": "Neon",
+          "agent": "Omen",
+          "pct": 88
+        },
+        {
+          "agent": "Sova",
+          "pct": 75
+        },
+        {
+          "agent": "Fade",
+          "pct": 25
+        },
+        {
+          "agent": "Chamber",
+          "pct": 88
+        },
+        {
+          "agent": "Hush",
+          "pct": 13
+        },
+        {
+          "agent": "Waylay",
           "pct": 0
         },
         {
           "agent": "Cypher",
-          "pct": 67
+          "pct": 13
         },
         {
-          "agent": "Sova",
-          "pct": 83
-        },
-        {
-          "agent": "Fade",
+          "agent": "Harbor",
           "pct": 0
         },
         {
-          "agent": "Chamber",
-          "pct": 17
+          "agent": "Astra",
+          "pct": 0
         },
         {
-          "agent": "Waylay",
-          "pct": 100
+          "agent": "Sage",
+          "pct": 75
         },
         {
-          "agent": "Yoru",
-          "pct": 67
-        },
-        {
-          "agent": "Phoenix",
-          "pct": 17
+          "agent": "Clove",
+          "pct": 13
         },
         {
           "agent": "Viper",
@@ -564,62 +320,14 @@
         },
         {
           "agent": "Jett",
-          "pct": 0
+          "pct": 13
         },
         {
           "agent": "Raze",
           "pct": 0
         },
         {
-          "agent": "Sage",
-          "pct": 0
-        },
-        {
-          "agent": "Brimstone",
-          "pct": 0
-        },
-        {
-          "agent": "Skye",
-          "pct": 0
-        },
-        {
-          "agent": "Vyse",
-          "pct": 0
-        },
-        {
-          "agent": "Killjoy",
-          "pct": 17
-        },
-        {
-          "agent": "Hush",
-          "pct": 0
-        },
-        {
-          "agent": "Clove",
-          "pct": 0
-        },
-        {
-          "agent": "Tejo",
-          "pct": 17
-        },
-        {
-          "agent": "Astra",
-          "pct": 17
-        },
-        {
-          "agent": "Reyna",
-          "pct": 17
-        },
-        {
-          "agent": "Harbor",
-          "pct": 17
-        },
-        {
-          "agent": "Breach",
-          "pct": 0
-        },
-        {
-          "agent": "Kayo",
+          "agent": "Yoru",
           "pct": 0
         },
         {
@@ -627,11 +335,47 @@
           "pct": 0
         },
         {
-          "agent": "Veto",
+          "agent": "Brimstone",
+          "pct": 0
+        },
+        {
+          "agent": "Vyse",
+          "pct": 0
+        },
+        {
+          "agent": "Reyna",
+          "pct": 0
+        },
+        {
+          "agent": "Breach",
+          "pct": 0
+        },
+        {
+          "agent": "Killjoy",
+          "pct": 0
+        },
+        {
+          "agent": "Phoenix",
+          "pct": 0
+        },
+        {
+          "agent": "Kayo",
+          "pct": 0
+        },
+        {
+          "agent": "Skye",
           "pct": 0
         },
         {
           "agent": "Gekko",
+          "pct": 0
+        },
+        {
+          "agent": "Tejo",
+          "pct": 0
+        },
+        {
+          "agent": "Veto",
           "pct": 0
         },
         {
@@ -646,21 +390,17 @@
     },
     {
       "name": "Bind",
-      "matches": 3,
-      "atkWin": 74,
-      "defWin": 26,
+      "matches": 2,
+      "atkWin": 70,
+      "defWin": 30,
       "picks": [
+        {
+          "agent": "Neon",
+          "pct": 25
+        },
         {
           "agent": "Omen",
           "pct": 0
-        },
-        {
-          "agent": "Neon",
-          "pct": 33
-        },
-        {
-          "agent": "Cypher",
-          "pct": 17
         },
         {
           "agent": "Sova",
@@ -668,74 +408,22 @@
         },
         {
           "agent": "Fade",
-          "pct": 50
-        },
-        {
-          "agent": "Chamber",
-          "pct": 33
-        },
-        {
-          "agent": "Waylay",
-          "pct": 67
-        },
-        {
-          "agent": "Yoru",
-          "pct": 0
-        },
-        {
-          "agent": "Phoenix",
-          "pct": 0
-        },
-        {
-          "agent": "Viper",
-          "pct": 83
-        },
-        {
-          "agent": "Jett",
-          "pct": 17
-        },
-        {
-          "agent": "Raze",
-          "pct": 17
-        },
-        {
-          "agent": "Sage",
-          "pct": 0
-        },
-        {
-          "agent": "Brimstone",
           "pct": 100
         },
         {
-          "agent": "Skye",
-          "pct": 67
-        },
-        {
-          "agent": "Vyse",
-          "pct": 0
-        },
-        {
-          "agent": "Killjoy",
-          "pct": 0
+          "agent": "Chamber",
+          "pct": 25
         },
         {
           "agent": "Hush",
-          "pct": 17
+          "pct": 75
         },
         {
-          "agent": "Clove",
-          "pct": 0
+          "agent": "Waylay",
+          "pct": 50
         },
         {
-          "agent": "Tejo",
-          "pct": 0
-        },
-        {
-          "agent": "Astra",
-          "pct": 0
-        },
-        {
-          "agent": "Reyna",
+          "agent": "Cypher",
           "pct": 0
         },
         {
@@ -743,11 +431,31 @@
           "pct": 0
         },
         {
-          "agent": "Breach",
+          "agent": "Astra",
           "pct": 0
         },
         {
-          "agent": "Kayo",
+          "agent": "Sage",
+          "pct": 0
+        },
+        {
+          "agent": "Clove",
+          "pct": 25
+        },
+        {
+          "agent": "Viper",
+          "pct": 75
+        },
+        {
+          "agent": "Jett",
+          "pct": 0
+        },
+        {
+          "agent": "Raze",
+          "pct": 50
+        },
+        {
+          "agent": "Yoru",
           "pct": 0
         },
         {
@@ -755,11 +463,175 @@
           "pct": 0
         },
         {
-          "agent": "Veto",
+          "agent": "Brimstone",
+          "pct": 75
+        },
+        {
+          "agent": "Vyse",
+          "pct": 0
+        },
+        {
+          "agent": "Reyna",
+          "pct": 0
+        },
+        {
+          "agent": "Breach",
+          "pct": 0
+        },
+        {
+          "agent": "Killjoy",
+          "pct": 0
+        },
+        {
+          "agent": "Phoenix",
+          "pct": 0
+        },
+        {
+          "agent": "Kayo",
+          "pct": 0
+        },
+        {
+          "agent": "Skye",
           "pct": 0
         },
         {
           "agent": "Gekko",
+          "pct": 0
+        },
+        {
+          "agent": "Tejo",
+          "pct": 0
+        },
+        {
+          "agent": "Veto",
+          "pct": 0
+        },
+        {
+          "agent": "Deadlock",
+          "pct": 0
+        },
+        {
+          "agent": "Miks",
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "name": "Haven",
+      "matches": 2,
+      "atkWin": 58,
+      "defWin": 42,
+      "picks": [
+        {
+          "agent": "Neon",
+          "pct": 100
+        },
+        {
+          "agent": "Omen",
+          "pct": 100
+        },
+        {
+          "agent": "Sova",
+          "pct": 100
+        },
+        {
+          "agent": "Fade",
+          "pct": 0
+        },
+        {
+          "agent": "Chamber",
+          "pct": 75
+        },
+        {
+          "agent": "Hush",
+          "pct": 0
+        },
+        {
+          "agent": "Waylay",
+          "pct": 0
+        },
+        {
+          "agent": "Cypher",
+          "pct": 25
+        },
+        {
+          "agent": "Harbor",
+          "pct": 0
+        },
+        {
+          "agent": "Astra",
+          "pct": 0
+        },
+        {
+          "agent": "Sage",
+          "pct": 0
+        },
+        {
+          "agent": "Clove",
+          "pct": 0
+        },
+        {
+          "agent": "Viper",
+          "pct": 25
+        },
+        {
+          "agent": "Jett",
+          "pct": 0
+        },
+        {
+          "agent": "Raze",
+          "pct": 0
+        },
+        {
+          "agent": "Yoru",
+          "pct": 25
+        },
+        {
+          "agent": "Iso",
+          "pct": 50
+        },
+        {
+          "agent": "Brimstone",
+          "pct": 0
+        },
+        {
+          "agent": "Vyse",
+          "pct": 0
+        },
+        {
+          "agent": "Reyna",
+          "pct": 0
+        },
+        {
+          "agent": "Breach",
+          "pct": 0
+        },
+        {
+          "agent": "Killjoy",
+          "pct": 0
+        },
+        {
+          "agent": "Phoenix",
+          "pct": 0
+        },
+        {
+          "agent": "Kayo",
+          "pct": 0
+        },
+        {
+          "agent": "Skye",
+          "pct": 0
+        },
+        {
+          "agent": "Gekko",
+          "pct": 0
+        },
+        {
+          "agent": "Tejo",
+          "pct": 0
+        },
+        {
+          "agent": "Veto",
           "pct": 0
         },
         {
@@ -775,19 +647,143 @@
     {
       "name": "Corrode",
       "matches": 1,
-      "atkWin": 0,
-      "defWin": 0,
+      "atkWin": 57,
+      "defWin": 43,
       "picks": [
-        {
-          "agent": "Omen",
-          "pct": 100
-        },
         {
           "agent": "Neon",
           "pct": 100
         },
         {
+          "agent": "Omen",
+          "pct": 50
+        },
+        {
+          "agent": "Sova",
+          "pct": 0
+        },
+        {
+          "agent": "Fade",
+          "pct": 100
+        },
+        {
+          "agent": "Chamber",
+          "pct": 100
+        },
+        {
+          "agent": "Hush",
+          "pct": 50
+        },
+        {
+          "agent": "Waylay",
+          "pct": 0
+        },
+        {
           "agent": "Cypher",
+          "pct": 0
+        },
+        {
+          "agent": "Harbor",
+          "pct": 0
+        },
+        {
+          "agent": "Astra",
+          "pct": 0
+        },
+        {
+          "agent": "Sage",
+          "pct": 50
+        },
+        {
+          "agent": "Clove",
+          "pct": 50
+        },
+        {
+          "agent": "Viper",
+          "pct": 0
+        },
+        {
+          "agent": "Jett",
+          "pct": 0
+        },
+        {
+          "agent": "Raze",
+          "pct": 0
+        },
+        {
+          "agent": "Yoru",
+          "pct": 0
+        },
+        {
+          "agent": "Iso",
+          "pct": 0
+        },
+        {
+          "agent": "Brimstone",
+          "pct": 0
+        },
+        {
+          "agent": "Vyse",
+          "pct": 0
+        },
+        {
+          "agent": "Reyna",
+          "pct": 0
+        },
+        {
+          "agent": "Breach",
+          "pct": 0
+        },
+        {
+          "agent": "Killjoy",
+          "pct": 0
+        },
+        {
+          "agent": "Phoenix",
+          "pct": 0
+        },
+        {
+          "agent": "Kayo",
+          "pct": 0
+        },
+        {
+          "agent": "Skye",
+          "pct": 0
+        },
+        {
+          "agent": "Gekko",
+          "pct": 0
+        },
+        {
+          "agent": "Tejo",
+          "pct": 0
+        },
+        {
+          "agent": "Veto",
+          "pct": 0
+        },
+        {
+          "agent": "Deadlock",
+          "pct": 0
+        },
+        {
+          "agent": "Miks",
+          "pct": 0
+        }
+      ]
+    },
+    {
+      "name": "Summit",
+      "matches": 1,
+      "atkWin": 67,
+      "defWin": 33,
+      "picks": [
+        {
+          "agent": "Neon",
+          "pct": 100
+        },
+        {
+          "agent": "Omen",
           "pct": 100
         },
         {
@@ -800,18 +796,34 @@
         },
         {
           "agent": "Chamber",
-          "pct": 0
+          "pct": 50
+        },
+        {
+          "agent": "Hush",
+          "pct": 50
         },
         {
           "agent": "Waylay",
-          "pct": 100
-        },
-        {
-          "agent": "Yoru",
           "pct": 0
         },
         {
-          "agent": "Phoenix",
+          "agent": "Cypher",
+          "pct": 0
+        },
+        {
+          "agent": "Harbor",
+          "pct": 50
+        },
+        {
+          "agent": "Astra",
+          "pct": 0
+        },
+        {
+          "agent": "Sage",
+          "pct": 50
+        },
+        {
+          "agent": "Clove",
           "pct": 0
         },
         {
@@ -827,55 +839,7 @@
           "pct": 0
         },
         {
-          "agent": "Sage",
-          "pct": 0
-        },
-        {
-          "agent": "Brimstone",
-          "pct": 0
-        },
-        {
-          "agent": "Skye",
-          "pct": 0
-        },
-        {
-          "agent": "Vyse",
-          "pct": 0
-        },
-        {
-          "agent": "Killjoy",
-          "pct": 0
-        },
-        {
-          "agent": "Hush",
-          "pct": 0
-        },
-        {
-          "agent": "Clove",
-          "pct": 0
-        },
-        {
-          "agent": "Tejo",
-          "pct": 0
-        },
-        {
-          "agent": "Astra",
-          "pct": 0
-        },
-        {
-          "agent": "Reyna",
-          "pct": 0
-        },
-        {
-          "agent": "Harbor",
-          "pct": 0
-        },
-        {
-          "agent": "Breach",
-          "pct": 0
-        },
-        {
-          "agent": "Kayo",
+          "agent": "Yoru",
           "pct": 0
         },
         {
@@ -883,11 +847,47 @@
           "pct": 0
         },
         {
-          "agent": "Veto",
+          "agent": "Brimstone",
+          "pct": 0
+        },
+        {
+          "agent": "Vyse",
+          "pct": 0
+        },
+        {
+          "agent": "Reyna",
+          "pct": 0
+        },
+        {
+          "agent": "Breach",
+          "pct": 0
+        },
+        {
+          "agent": "Killjoy",
+          "pct": 0
+        },
+        {
+          "agent": "Phoenix",
+          "pct": 0
+        },
+        {
+          "agent": "Kayo",
+          "pct": 0
+        },
+        {
+          "agent": "Skye",
           "pct": 0
         },
         {
           "agent": "Gekko",
+          "pct": 0
+        },
+        {
+          "agent": "Tejo",
+          "pct": 0
+        },
+        {
+          "agent": "Veto",
           "pct": 0
         },
         {
@@ -901,6 +901,6 @@
       ]
     }
   ],
-  "syncedAt": "2026-12-07T12:13:29.810Z",
+  "syncedAt": "2026-12-08T13:43:24.019Z",
   "source": "vlr.gg"
 }
