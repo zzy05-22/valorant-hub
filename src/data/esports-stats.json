@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T17:26:39.434Z",
+  "syncedAt": "2026-12-13T16:43:59.043Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -1333,8 +1333,8 @@
       "assists": 107
     },
     {
-      "name": "never",
-      "team": "die",
+      "name": "uzumo",
+      "team": "",
       "maps": 10,
       "rounds": 178,
       "rating": 1.34,
@@ -1428,103 +1428,103 @@
     },
     {
       "rank": 1,
-      "name": "100 Thieves",
-      "region": "United States"
-    },
-    {
-      "rank": 2,
       "name": "LEVIATÁN",
       "region": "Argentina"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "name": "NRG",
       "region": "United States"
     },
     {
-      "rank": 4,
-      "name": "G2 Esports",
+      "rank": 3,
+      "name": "100 Thieves",
       "region": "United States"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "SaD Esports",
       "region": "United States"
     },
     {
-      "rank": 6,
-      "name": "Shopify Rebellion Black",
-      "region": "United States"
-    },
-    {
-      "rank": 7,
-      "name": "Sentinels",
-      "region": "United States"
-    },
-    {
-      "rank": 8,
+      "rank": 5,
       "name": "meowwwwwwwwwwwwwwww",
       "region": "International"
     },
     {
-      "rank": 9,
+      "rank": 6,
       "name": "Maryville University",
       "region": "United States"
     },
     {
-      "rank": 10,
+      "rank": 7,
       "name": "yoshi industries",
       "region": "International"
     },
     {
-      "rank": 1,
-      "name": "LOUD",
-      "region": "Brazil"
+      "rank": 8,
+      "name": "G2 Esports",
+      "region": "United States"
     },
     {
-      "rank": 2,
+      "rank": 9,
+      "name": "Oafs",
+      "region": "United States"
+    },
+    {
+      "rank": 10,
+      "name": "Shopify Rebellion Black",
+      "region": "United States"
+    },
+    {
+      "rank": 1,
       "name": "2Game Esports",
       "region": "Brazil"
     },
     {
-      "rank": 3,
+      "rank": 2,
       "name": "MIBR",
       "region": "Brazil"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "ELEVATE",
       "region": "Brazil"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "MIBR Academy",
       "region": "Brazil"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "SÓ TEM VELHO",
       "region": "Brazil"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "Fluxo W7M",
       "region": "Brazil"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Mafiosos",
       "region": "Brazil"
     },
     {
+      "rank": 8,
+      "name": "LOUD",
+      "region": "Brazil"
+    },
+    {
       "rank": 9,
-      "name": "BRASIL2002",
-      "region": "International"
+      "name": "Team Solid",
+      "region": "Brazil"
     },
     {
       "rank": 10,
-      "name": "Team Solid",
-      "region": "Brazil"
+      "name": "BRASIL2002",
+      "region": "International"
     }
   ]
 }
