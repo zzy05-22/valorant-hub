@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-13T16:43:59.043Z",
+  "syncedAt": "2026-12-14T18:01:56.200Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -480,7 +480,7 @@
     },
     {
       "name": "Shyy",
-      "team": "EL L",
+      "team": "",
       "maps": 5,
       "rounds": 102,
       "rating": 1.4,
@@ -1459,21 +1459,21 @@
     {
       "rank": 7,
       "name": "yoshi industries",
-      "region": "International"
-    },
-    {
-      "rank": 8,
-      "name": "G2 Esports",
       "region": "United States"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Oafs",
       "region": "United States"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Shopify Rebellion Black",
+      "region": "United States"
+    },
+    {
+      "rank": 10,
+      "name": "Division One",
       "region": "United States"
     },
     {
@@ -1518,12 +1518,12 @@
     },
     {
       "rank": 9,
-      "name": "Team Solid",
+      "name": "44 AIM",
       "region": "Brazil"
     },
     {
       "rank": 10,
-      "name": "BRASIL2002",
+      "name": "Kairos",
       "region": "International"
     }
   ]
