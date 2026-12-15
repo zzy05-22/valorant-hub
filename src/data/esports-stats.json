@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T18:01:56.200Z",
+  "syncedAt": "2026-12-15T22:15:43.712Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -592,7 +592,7 @@
     },
     {
       "name": "HYUN",
-      "team": "IGZA",
+      "team": "",
       "maps": 12,
       "rounds": 212,
       "rating": 1.39,
@@ -872,7 +872,7 @@
     },
     {
       "name": "skyppervz",
-      "team": "9ZG",
+      "team": "",
       "maps": 10,
       "rounds": 198,
       "rating": 1.36,
@@ -1423,8 +1423,8 @@
     },
     {
       "rank": 10,
-      "name": "Gentle Mates",
-      "region": "Europe"
+      "name": "Eternal Fire",
+      "region": "Türkiye"
     },
     {
       "rank": 1,
