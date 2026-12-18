@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-17T08:58:04.722Z",
+  "syncedAt": "2026-12-18T08:54:57.147Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -74,7 +74,7 @@
     },
     {
       "name": "4z4z1",
-      "team": "Akid",
+      "team": "VESS",
       "maps": 8,
       "rounds": 145,
       "rating": 1.49,
@@ -1468,12 +1468,12 @@
     },
     {
       "rank": 9,
-      "name": "Shopify Rebellion Black",
+      "name": "YFP",
       "region": "United States"
     },
     {
       "rank": 10,
-      "name": "Division One",
+      "name": "Shopify Rebellion Black",
       "region": "United States"
     },
     {
@@ -1488,22 +1488,22 @@
     },
     {
       "rank": 3,
-      "name": "ELEVATE",
-      "region": "Brazil"
-    },
-    {
-      "rank": 4,
       "name": "MIBR Academy",
       "region": "Brazil"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "SÓ TEM VELHO",
       "region": "Brazil"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Fluxo W7M",
+      "region": "Brazil"
+    },
+    {
+      "rank": 6,
+      "name": "ELEVATE",
       "region": "Brazil"
     },
     {
