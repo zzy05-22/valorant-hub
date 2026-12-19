@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T08:54:57.147Z",
+  "syncedAt": "2026-12-19T08:42:58.353Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -467,16 +467,16 @@
     {
       "name": "koalanoob",
       "team": "AQ",
-      "maps": 41,
-      "rounds": 791,
+      "maps": 43,
+      "rounds": 837,
       "rating": 1.4,
-      "acs": 280,
-      "kd": 1.41,
+      "acs": 274,
+      "kd": 1.4,
       "kast": "79%",
       "adr": 183.7,
-      "kills": 712,
-      "deaths": 505,
-      "assists": 226
+      "kills": 751,
+      "deaths": 535,
+      "assists": 246
     },
     {
       "name": "Shyy",
@@ -1393,28 +1393,28 @@
     },
     {
       "rank": 4,
-      "name": "CGN Esports",
-      "region": "Germany"
-    },
-    {
-      "rank": 5,
       "name": "Team Liquid",
       "region": "Europe"
     },
     {
+      "rank": 5,
+      "name": "CGN Esports",
+      "region": "Germany"
+    },
+    {
       "rank": 6,
+      "name": "Eintracht Frankfurt",
+      "region": "Germany"
+    },
+    {
+      "rank": 7,
       "name": "Team Heretics",
       "region": "Europe"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "FUT Esports",
       "region": "Türkiye"
-    },
-    {
-      "rank": 8,
-      "name": "Eintracht Frankfurt",
-      "region": "Germany"
     },
     {
       "rank": 9,
@@ -1448,27 +1448,27 @@
     },
     {
       "rank": 5,
+      "name": "YFP",
+      "region": "United States"
+    },
+    {
+      "rank": 6,
       "name": "meowwwwwwwwwwwwwwww",
       "region": "International"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Maryville University",
       "region": "United States"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "name": "yoshi industries",
       "region": "United States"
     },
     {
-      "rank": 8,
-      "name": "Oafs",
-      "region": "United States"
-    },
-    {
       "rank": 9,
-      "name": "YFP",
+      "name": "Oafs",
       "region": "United States"
     },
     {
@@ -1513,18 +1513,18 @@
     },
     {
       "rank": 8,
-      "name": "LOUD",
-      "region": "Brazil"
-    },
-    {
-      "rank": 9,
       "name": "44 AIM",
       "region": "Brazil"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Kairos",
       "region": "International"
+    },
+    {
+      "rank": 10,
+      "name": "Team Solid",
+      "region": "Brazil"
     }
   ]
 }
