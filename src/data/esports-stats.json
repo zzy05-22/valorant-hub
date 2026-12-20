@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T08:42:58.353Z",
+  "syncedAt": "2026-12-20T08:47:09.903Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -15,6 +15,20 @@
       "kills": 229,
       "deaths": 111,
       "assists": 28
+    },
+    {
+      "name": "Cryocells",
+      "team": "100T",
+      "maps": 6,
+      "rounds": 128,
+      "rating": 1.58,
+      "acs": 286,
+      "kd": 2.01,
+      "kast": "77%",
+      "adr": 179.9,
+      "kills": 139,
+      "deaths": 69,
+      "assists": 16
     },
     {
       "name": "yukine",
@@ -467,30 +481,16 @@
     {
       "name": "koalanoob",
       "team": "AQ",
-      "maps": 43,
-      "rounds": 837,
+      "maps": 45,
+      "rounds": 879,
       "rating": 1.4,
-      "acs": 274,
-      "kd": 1.4,
+      "acs": 276,
+      "kd": 1.41,
       "kast": "79%",
       "adr": 183.7,
-      "kills": 751,
-      "deaths": 535,
-      "assists": 246
-    },
-    {
-      "name": "Shyy",
-      "team": "",
-      "maps": 5,
-      "rounds": 102,
-      "rating": 1.4,
-      "acs": 259,
-      "kd": 1.79,
-      "kast": "75%",
-      "adr": 170.5,
-      "kills": 100,
-      "deaths": 56,
-      "assists": 26
+      "kills": 795,
+      "deaths": 565,
+      "assists": 259
     },
     {
       "name": "Elle",
@@ -1359,20 +1359,6 @@
       "kills": 119,
       "deaths": 71,
       "assists": 66
-    },
-    {
-      "name": "mehzy",
-      "team": "",
-      "maps": 10,
-      "rounds": 183,
-      "rating": 1.33,
-      "acs": 273,
-      "kd": 1.51,
-      "kast": "75%",
-      "adr": 180.8,
-      "kills": 184,
-      "deaths": 122,
-      "assists": 51
     }
   ],
   "teams": [
@@ -1413,18 +1399,18 @@
     },
     {
       "rank": 8,
-      "name": "FUT Esports",
-      "region": "Türkiye"
-    },
-    {
-      "rank": 9,
       "name": "Galatasaray Esports",
       "region": "Türkiye"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Gentle Mates",
       "region": "Europe"
+    },
+    {
+      "rank": 10,
+      "name": "FOKUS",
+      "region": "Germany"
     },
     {
       "rank": 1,
@@ -1468,12 +1454,12 @@
     },
     {
       "rank": 9,
-      "name": "Oafs",
+      "name": "Sentinels",
       "region": "United States"
     },
     {
       "rank": 10,
-      "name": "Shopify Rebellion Black",
+      "name": "Oafs",
       "region": "United States"
     },
     {
