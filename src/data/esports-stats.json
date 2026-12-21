@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T08:47:09.903Z",
+  "syncedAt": "2026-12-21T09:48:25.377Z",
   "source": "vlr.gg",
   "players": [
     {
@@ -15,20 +15,6 @@
       "kills": 229,
       "deaths": 111,
       "assists": 28
-    },
-    {
-      "name": "Cryocells",
-      "team": "100T",
-      "maps": 6,
-      "rounds": 128,
-      "rating": 1.58,
-      "acs": 286,
-      "kd": 2.01,
-      "kast": "77%",
-      "adr": 179.9,
-      "kills": 139,
-      "deaths": 69,
-      "assists": 16
     },
     {
       "name": "yukine",
@@ -283,6 +269,20 @@
       "assists": 42
     },
     {
+      "name": "Cryocells",
+      "team": "100T",
+      "maps": 8,
+      "rounds": 169,
+      "rating": 1.42,
+      "acs": 265,
+      "kd": 1.75,
+      "kast": "75%",
+      "adr": 165,
+      "kills": 168,
+      "deaths": 96,
+      "assists": 22
+    },
+    {
       "name": "chqse",
       "team": "",
       "maps": 9,
@@ -481,16 +481,16 @@
     {
       "name": "koalanoob",
       "team": "AQ",
-      "maps": 45,
-      "rounds": 879,
+      "maps": 46,
+      "rounds": 901,
       "rating": 1.4,
       "acs": 276,
       "kd": 1.41,
       "kast": "79%",
       "adr": 183.7,
-      "kills": 795,
-      "deaths": 565,
-      "assists": 259
+      "kills": 818,
+      "deaths": 579,
+      "assists": 262
     },
     {
       "name": "Elle",
@@ -1454,12 +1454,12 @@
     },
     {
       "rank": 9,
-      "name": "Sentinels",
+      "name": "Oafs",
       "region": "United States"
     },
     {
       "rank": 10,
-      "name": "Oafs",
+      "name": "Shopify Rebellion Black",
       "region": "United States"
     },
     {

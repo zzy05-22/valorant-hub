@@ -1,71 +1,6 @@
 {
   "matches": [
     {
-      "href": "/801736/meatzn-vs-sharper-esports-vct-2027-pacific-kickoff-last-chance-gf",
-      "teamA": "MeatZn",
-      "teamB": "Sharper Esports",
-      "scoreA": 0,
-      "scoreB": 1,
-      "winner": "B",
-      "status": "completed",
-      "time": "12:00 AM",
-      "event": "VCT 2027: Pacific Kickoff - Last Chance",
-      "series": "Main Event–Grand Final",
-      "date": "Sun, December 20, 2026"
-    },
-    {
-      "href": "/799232/nongshim-redforce-vs-qt-dig-gwangju-esports-series-asia-2026-d2",
-      "teamA": "Nongshim RedForce",
-      "teamB": "QT DIG∞",
-      "scoreA": 0,
-      "scoreB": 0,
-      "winner": null,
-      "status": "completed",
-      "time": "12:35 AM",
-      "event": "Gwangju Esports Series Asia 2026",
-      "series": "Main Event–Day 2",
-      "date": "Sun, December 20, 2026"
-    },
-    {
-      "href": "/800258/gentle-mates-vs-eintracht-frankfurt-project-blender-2026-gf",
-      "teamA": "Gentle Mates",
-      "teamB": "Eintracht Frankfurt",
-      "scoreA": null,
-      "scoreB": null,
-      "winner": null,
-      "status": "upcoming",
-      "time": "8:00 AM",
-      "event": "Project Blender 2026",
-      "series": "Phase 3–Grand Final",
-      "date": "Sun, December 20, 2026"
-    },
-    {
-      "href": "/803556/tbd-sen-city-classic-2026-sf",
-      "teamA": "TBD",
-      "teamB": "TBD",
-      "scoreA": null,
-      "scoreB": null,
-      "winner": null,
-      "status": "upcoming",
-      "time": "4:00 PM",
-      "event": "SEN City Classic 2026",
-      "series": "Main Event–Semifinals",
-      "date": "Sun, December 20, 2026"
-    },
-    {
-      "href": "/803557/tbd-sen-city-classic-2026-gf",
-      "teamA": "TBD",
-      "teamB": "TBD",
-      "scoreA": null,
-      "scoreB": null,
-      "winner": null,
-      "status": "upcoming",
-      "time": "6:30 PM",
-      "event": "SEN City Classic 2026",
-      "series": "Main Event–Grand Final",
-      "date": "Sun, December 20, 2026"
-    },
-    {
       "href": "/802309/fut-esports-vs-bbl-esports-tesfed-turkish-cup-2026-main-event-ubf",
       "teamA": "FUT Esports",
       "teamB": "BBL Esports",
@@ -73,7 +8,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "6:30 AM",
+      "time": "7:30 AM",
       "event": "TESFED Turkish Cup 2026",
       "series": "Main Event–Upper Final",
       "date": "Mon, December 21, 2026"
@@ -86,7 +21,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "9:30 AM",
+      "time": "10:30 AM",
       "event": "TESFED Turkish Cup 2026",
       "series": "Main Event–Lower Round 1",
       "date": "Mon, December 21, 2026"
@@ -99,7 +34,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "7:00 AM",
+      "time": "8:00 AM",
       "event": "TESFED Turkish Cup 2026",
       "series": "Main Event–Lower Final",
       "date": "Tue, December 22, 2026"
@@ -112,7 +47,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "8:00 AM",
+      "time": "9:00 AM",
       "event": "TESFED Turkish Cup 2026",
       "series": "Main Event–Grand Final",
       "date": "Sun, December 27, 2026"
@@ -125,7 +60,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Mon, January 11, 2027"
@@ -138,7 +73,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Mon, January 11, 2027"
@@ -151,20 +86,20 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Tue, January 12, 2027"
     },
     {
-      "href": "/800954/xipto-esports-vs-tbd-vct-2027-pacific-kickoff-ur1",
-      "teamA": "TBD",
+      "href": "/800954/sharper-esports-vs-xipto-esports-vct-2027-pacific-kickoff-ur1",
+      "teamA": "Sharper Esports",
       "teamB": "Xipto Esports",
       "scoreA": null,
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Tue, January 12, 2027"
@@ -177,7 +112,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Wed, January 13, 2027"
@@ -190,7 +125,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Wed, January 13, 2027"
@@ -203,7 +138,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Thu, January 14, 2027"
@@ -216,7 +151,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Thu, January 14, 2027"
@@ -229,7 +164,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "8:00 AM",
+      "time": "9:00 AM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Thu, January 14, 2027"
@@ -242,7 +177,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "11:00 AM",
+      "time": "12:00 PM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Thu, January 14, 2027"
@@ -255,7 +190,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "12:00 PM",
+      "time": "1:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Thu, January 14, 2027"
@@ -268,7 +203,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "3:00 PM",
+      "time": "4:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Thu, January 14, 2027"
@@ -281,7 +216,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Fri, January 15, 2027"
@@ -294,7 +229,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Fri, January 15, 2027"
@@ -307,7 +242,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "8:00 AM",
+      "time": "9:00 AM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Fri, January 15, 2027"
@@ -320,7 +255,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "11:00 AM",
+      "time": "12:00 PM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Fri, January 15, 2027"
@@ -333,7 +268,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "12:00 PM",
+      "time": "1:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Fri, January 15, 2027"
@@ -346,7 +281,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "3:00 PM",
+      "time": "4:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 1",
       "date": "Fri, January 15, 2027"
@@ -359,7 +294,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Sat, January 16, 2027"
@@ -372,7 +307,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Sat, January 16, 2027"
@@ -385,7 +320,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "8:00 AM",
+      "time": "9:00 AM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sat, January 16, 2027"
@@ -398,7 +333,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "11:00 AM",
+      "time": "12:00 PM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sat, January 16, 2027"
@@ -411,7 +346,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "12:00 PM",
+      "time": "1:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sat, January 16, 2027"
@@ -424,7 +359,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "3:00 PM",
+      "time": "4:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sat, January 16, 2027"
@@ -437,7 +372,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 3",
       "date": "Sun, January 17, 2027"
@@ -450,7 +385,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Upper Round 3",
       "date": "Sun, January 17, 2027"
@@ -463,7 +398,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "8:00 AM",
+      "time": "9:00 AM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sun, January 17, 2027"
@@ -476,7 +411,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "11:00 AM",
+      "time": "12:00 PM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sun, January 17, 2027"
@@ -489,7 +424,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "12:00 PM",
+      "time": "1:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sun, January 17, 2027"
@@ -502,7 +437,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "3:00 PM",
+      "time": "4:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Upper Round 2",
       "date": "Sun, January 17, 2027"
@@ -515,7 +450,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 2",
       "date": "Tue, January 19, 2027"
@@ -528,7 +463,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 2",
       "date": "Tue, January 19, 2027"
@@ -541,7 +476,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Lower Round 1",
       "date": "Wed, January 20, 2027"
@@ -554,7 +489,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Lower Round 1",
       "date": "Wed, January 20, 2027"
@@ -567,7 +502,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 3",
       "date": "Thu, January 21, 2027"
@@ -580,7 +515,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "VCT 2027: Pacific Kickoff",
       "series": "Main Event–Middle Round 3",
       "date": "Thu, January 21, 2027"
@@ -593,7 +528,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "8:00 AM",
+      "time": "9:00 AM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Thu, January 21, 2027"
@@ -606,7 +541,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "11:00 AM",
+      "time": "12:00 PM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Thu, January 21, 2027"
@@ -619,7 +554,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "12:00 PM",
+      "time": "1:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Thu, January 21, 2027"
@@ -632,7 +567,7 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "3:00 PM",
+      "time": "4:00 PM",
       "event": "VCT 2027: Americas Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Thu, January 21, 2027"
@@ -645,10 +580,140 @@
       "scoreB": null,
       "winner": null,
       "status": "upcoming",
-      "time": "8:00 AM",
+      "time": "9:00 AM",
       "event": "VCT 2027: EMEA Kickoff",
       "series": "Main Event–Middle Round 1",
       "date": "Fri, January 22, 2027"
+    },
+    {
+      "href": "/801919/tbd-vct-2027-emea-kickoff-mr1",
+      "teamA": "TBD",
+      "teamB": "TBD",
+      "scoreA": null,
+      "scoreB": null,
+      "winner": null,
+      "status": "upcoming",
+      "time": "12:00 PM",
+      "event": "VCT 2027: EMEA Kickoff",
+      "series": "Main Event–Middle Round 1",
+      "date": "Fri, January 22, 2027"
+    },
+    {
+      "href": "/801953/tbd-vct-2027-americas-kickoff-mr1",
+      "teamA": "TBD",
+      "teamB": "TBD",
+      "scoreA": null,
+      "scoreB": null,
+      "winner": null,
+      "status": "upcoming",
+      "time": "1:00 PM",
+      "event": "VCT 2027: Americas Kickoff",
+      "series": "Main Event–Middle Round 1",
+      "date": "Fri, January 22, 2027"
+    },
+    {
+      "href": "/801954/tbd-vct-2027-americas-kickoff-mr1",
+      "teamA": "TBD",
+      "teamB": "TBD",
+      "scoreA": null,
+      "scoreB": null,
+      "winner": null,
+      "status": "upcoming",
+      "time": "4:00 PM",
+      "event": "VCT 2027: Americas Kickoff",
+      "series": "Main Event–Middle Round 1",
+      "date": "Fri, January 22, 2027"
+    },
+    {
+      "href": "/800975/tbd-vct-2027-pacific-kickoff-lr2-a",
+      "teamA": "TBD",
+      "teamB": "TBD",
+      "scoreA": null,
+      "scoreB": null,
+      "winner": null,
+      "status": "upcoming",
+      "time": "3:00 AM",
+      "event": "VCT 2027: Pacific Kickoff",
+      "series": "Main Event–Lower Round 2",
+      "date": "Sat, January 23, 2027"
+    },
+    {
+      "href": "/800976/tbd-vct-2027-pacific-kickoff-lr2-a",
+      "teamA": "TBD",
+      "teamB": "TBD",
+      "scoreA": null,
+      "scoreB": null,
+      "winner": null,
+      "status": "upcoming",
+      "time": "6:00 AM",
+      "event": "VCT 2027: Pacific Kickoff",
+      "series": "Main Event–Lower Round 2",
+      "date": "Sat, January 23, 2027"
+    },
+    {
+      "href": "/803557/100-thieves-vs-fnatic-sen-city-classic-2026-gf",
+      "teamA": "100 Thieves",
+      "teamB": "FNATIC",
+      "scoreA": 2,
+      "scoreB": 0,
+      "winner": "A",
+      "status": "completed",
+      "time": "4:30 PM",
+      "event": "SEN City Classic 2026",
+      "series": "Main Event–Grand Final",
+      "date": "Sun, December 20, 2026"
+    },
+    {
+      "href": "/803556/sentinels-vs-fnatic-sen-city-classic-2026-sf",
+      "teamA": "Sentinels",
+      "teamB": "FNATIC",
+      "scoreA": 1,
+      "scoreB": 2,
+      "winner": "B",
+      "status": "completed",
+      "time": "1:00 PM",
+      "event": "SEN City Classic 2026",
+      "series": "Main Event–Semifinals",
+      "date": "Sun, December 20, 2026"
+    },
+    {
+      "href": "/800258/gentle-mates-vs-eintracht-frankfurt-project-blender-2026-gf",
+      "teamA": "Gentle Mates",
+      "teamB": "Eintracht Frankfurt",
+      "scoreA": 3,
+      "scoreB": 1,
+      "winner": "A",
+      "status": "completed",
+      "time": "9:00 AM",
+      "event": "Project Blender 2026",
+      "series": "Phase 3–Grand Final",
+      "date": "Sun, December 20, 2026"
+    },
+    {
+      "href": "/799232/nongshim-redforce-vs-qt-dig-gwangju-esports-series-asia-2026-d2",
+      "teamA": "Nongshim RedForce",
+      "teamB": "QT DIG∞",
+      "scoreA": 2,
+      "scoreB": 0,
+      "winner": "A",
+      "status": "completed",
+      "time": "1:35 AM",
+      "event": "Gwangju Esports Series Asia 2026",
+      "series": "Main Event–Day 2",
+      "date": "Sun, December 20, 2026"
+    },
+    {
+      "href": "/801736/meatzn-vs-sharper-esports-vct-2027-pacific-kickoff-last-chance-gf",
+      "teamA": "MeatZn",
+      "teamB": "Sharper Esports",
+      "scoreA": 0,
+      "scoreB": 3,
+      "winner": "B",
+      "status": "completed",
+      "time": "1:00 AM",
+      "event": "VCT 2027: Pacific Kickoff - Last Chance",
+      "series": "Main Event–Grand Final",
+      "date": "Sun, December 20, 2026"
     },
     {
       "href": "/803555/sentinels-vs-100-thieves-sen-city-classic-2026-d2",
@@ -658,7 +723,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "10:05 PM",
+      "time": "11:05 PM",
       "event": "SEN City Classic 2026",
       "series": "Main Event–Day 2",
       "date": "Sat, December 19, 2026"
@@ -671,7 +736,7 @@
       "scoreB": 0,
       "winner": "A",
       "status": "completed",
-      "time": "9:00 PM",
+      "time": "10:00 PM",
       "event": "China National Tournament Season 7: Finals",
       "series": "Playoffs–Grand Final",
       "date": "Sat, December 19, 2026"
@@ -684,7 +749,7 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "9:00 PM",
+      "time": "10:00 PM",
       "event": "Gwangju Esports Series Asia 2026",
       "series": "Main Event–Day 2",
       "date": "Sat, December 19, 2026"
@@ -697,7 +762,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "8:00 PM",
+      "time": "9:00 PM",
       "event": "SEN City Classic 2026",
       "series": "Main Event–Day 2",
       "date": "Sat, December 19, 2026"
@@ -710,7 +775,7 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "3:30 PM",
+      "time": "4:30 PM",
       "event": "SEN City Classic 2026",
       "series": "Main Event–Day 2",
       "date": "Sat, December 19, 2026"
@@ -723,7 +788,7 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "12:00 PM",
+      "time": "1:00 PM",
       "event": "SEN City Classic 2026",
       "series": "Main Event–Day 2",
       "date": "Sat, December 19, 2026"
@@ -736,7 +801,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "7:30 AM",
+      "time": "8:30 AM",
       "event": "Project Blender 2026",
       "series": "Phase 3–Semifinals",
       "date": "Sat, December 19, 2026"
@@ -749,7 +814,7 @@
       "scoreB": 0,
       "winner": "A",
       "status": "completed",
-      "time": "5:00 AM",
+      "time": "6:00 AM",
       "event": "Project Blender 2026",
       "series": "Phase 3–Semifinals",
       "date": "Sat, December 19, 2026"
@@ -762,7 +827,7 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "12:45 AM",
+      "time": "1:45 AM",
       "event": "Gwangju Esports Series Asia 2026",
       "series": "Main Event–Day 1",
       "date": "Sat, December 19, 2026"
@@ -775,7 +840,7 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "12:00 AM",
+      "time": "1:00 AM",
       "event": "VCT 2027: Pacific Kickoff - Last Chance",
       "series": "Main Event–Lower Final",
       "date": "Sat, December 19, 2026"
@@ -788,10 +853,10 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "11:35 PM",
+      "time": "12:35 AM",
       "event": "China National Tournament Season 7: Finals",
       "series": "Playoffs–Semifinals",
-      "date": "Fri, December 18, 2026"
+      "date": "Sat, December 19, 2026"
     },
     {
       "href": "/803551/fnatic-vs-100-thieves-sen-city-classic-2026-d1",
@@ -801,7 +866,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "9:20 PM",
+      "time": "10:20 PM",
       "event": "SEN City Classic 2026",
       "series": "Main Event–Day 1",
       "date": "Fri, December 18, 2026"
@@ -814,7 +879,7 @@
       "scoreB": 0,
       "winner": "A",
       "status": "completed",
-      "time": "9:00 PM",
+      "time": "10:00 PM",
       "event": "China National Tournament Season 7: Finals",
       "series": "Playoffs–Semifinals",
       "date": "Fri, December 18, 2026"
@@ -827,7 +892,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "9:00 PM",
+      "time": "10:00 PM",
       "event": "Gwangju Esports Series Asia 2026",
       "series": "Main Event–Day 1",
       "date": "Fri, December 18, 2026"
@@ -840,7 +905,7 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "5:00 PM",
+      "time": "6:00 PM",
       "event": "SEN City Classic 2026",
       "series": "Main Event–Day 1",
       "date": "Fri, December 18, 2026"
@@ -853,7 +918,7 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "12:00 PM",
+      "time": "1:00 PM",
       "event": "VCT 2027: America Kickoff - Last Chance Qualifier",
       "series": "Main Event–Grand Final",
       "date": "Fri, December 18, 2026"
@@ -866,7 +931,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "9:20 AM",
+      "time": "10:20 AM",
       "event": "Project Blender 2026",
       "series": "Phase 3–Quarterfinals",
       "date": "Fri, December 18, 2026"
@@ -879,7 +944,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "7:00 AM",
+      "time": "8:00 AM",
       "event": "Project Blender 2026",
       "series": "Phase 3–Quarterfinals",
       "date": "Fri, December 18, 2026"
@@ -892,7 +957,7 @@
       "scoreB": 0,
       "winner": "A",
       "status": "completed",
-      "time": "4:25 AM",
+      "time": "5:25 AM",
       "event": "Project Blender 2026",
       "series": "Phase 3–Quarterfinals",
       "date": "Fri, December 18, 2026"
@@ -905,7 +970,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "3:05 AM",
+      "time": "4:05 AM",
       "event": "VCT 2027: Pacific Kickoff - Last Chance",
       "series": "Main Event–Lower Round 1",
       "date": "Fri, December 18, 2026"
@@ -918,7 +983,7 @@
       "scoreB": 0,
       "winner": "A",
       "status": "completed",
-      "time": "2:00 AM",
+      "time": "3:00 AM",
       "event": "Project Blender 2026",
       "series": "Phase 3–Quarterfinals",
       "date": "Fri, December 18, 2026"
@@ -931,7 +996,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "12:00 AM",
+      "time": "1:00 AM",
       "event": "VCT 2027: Pacific Kickoff - Last Chance",
       "series": "Main Event–Upper Final",
       "date": "Fri, December 18, 2026"
@@ -944,7 +1009,7 @@
       "scoreB": 0,
       "winner": "A",
       "status": "completed",
-      "time": "4:20 PM",
+      "time": "5:20 PM",
       "event": "VCT 2027: America Kickoff - Last Chance Qualifier",
       "series": "Main Event–Round Robin",
       "date": "Thu, December 17, 2026"
@@ -957,7 +1022,7 @@
       "scoreB": 2,
       "winner": "B",
       "status": "completed",
-      "time": "1:20 PM",
+      "time": "2:20 PM",
       "event": "VCT 2027: America Kickoff - Last Chance Qualifier",
       "series": "Main Event–Round Robin",
       "date": "Thu, December 17, 2026"
@@ -970,77 +1035,12 @@
       "scoreB": 1,
       "winner": "A",
       "status": "completed",
-      "time": "10:00 AM",
+      "time": "11:00 AM",
       "event": "VCT 2027: America Kickoff - Last Chance Qualifier",
       "series": "Main Event–Round Robin",
       "date": "Thu, December 17, 2026"
-    },
-    {
-      "href": "/802308/bbl-esports-vs-pcific-esports-tesfed-turkish-cup-2026-main-event-ubsf",
-      "teamA": "BBL Esports",
-      "teamB": "PCIFIC Esports",
-      "scoreA": 2,
-      "scoreB": 1,
-      "winner": "A",
-      "status": "completed",
-      "time": "9:45 AM",
-      "event": "TESFED Turkish Cup 2026",
-      "series": "Main Event–Upper Semifinals",
-      "date": "Thu, December 17, 2026"
-    },
-    {
-      "href": "/802307/fut-esports-vs-eternal-fire-tesfed-turkish-cup-2026-main-event-ubsf",
-      "teamA": "FUT Esports",
-      "teamB": "Eternal Fire",
-      "scoreA": 2,
-      "scoreB": 1,
-      "winner": "A",
-      "status": "completed",
-      "time": "6:30 AM",
-      "event": "TESFED Turkish Cup 2026",
-      "series": "Main Event–Upper Semifinals",
-      "date": "Thu, December 17, 2026"
-    },
-    {
-      "href": "/801734/kryon-esports-vs-meatzn-vct-2027-pacific-kickoff-last-chance-ubsf",
-      "teamA": "Kryon Esports",
-      "teamB": "MeatZn",
-      "scoreA": 1,
-      "scoreB": 2,
-      "winner": "B",
-      "status": "completed",
-      "time": "2:10 AM",
-      "event": "VCT 2027: Pacific Kickoff - Last Chance",
-      "series": "Main Event–Upper Semifinals",
-      "date": "Thu, December 17, 2026"
-    },
-    {
-      "href": "/801733/revenant-xspark-vs-sharper-esports-vct-2027-pacific-kickoff-last-chance-ubsf",
-      "teamA": "Revenant XSpark",
-      "teamB": "Sharper Esports",
-      "scoreA": 0,
-      "scoreB": 2,
-      "winner": "B",
-      "status": "completed",
-      "time": "12:00 AM",
-      "event": "VCT 2027: Pacific Kickoff - Last Chance",
-      "series": "Main Event–Upper Semifinals",
-      "date": "Thu, December 17, 2026"
-    },
-    {
-      "href": "/798650/9z-globant-vs-leones-vct-2027-america-kickoff-latam-final-gf",
-      "teamA": "9z Globant",
-      "teamB": "LEONES",
-      "scoreA": 3,
-      "scoreB": 0,
-      "winner": "A",
-      "status": "completed",
-      "time": "12:00 PM",
-      "event": "VCT 2027: America Kickoff - LATAM Final",
-      "series": "Final–Grand Final",
-      "date": "Wed, December 16, 2026"
     }
   ],
-  "syncedAt": "2026-12-20T08:47:10.254Z",
+  "syncedAt": "2026-12-21T09:48:25.936Z",
   "source": "vlr.gg/matches"
 }
